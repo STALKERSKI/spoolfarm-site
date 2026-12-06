@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3D printing cost calculator — what a print really costs | SpoolFarm</title>
-<meta name="description" content="Work out the real cost of a 3D print: filament, electricity, printer depreciation, labour, packaging, failed prints and marketplace fees. A worked example, and the calculator in the SpoolFarm Android app.">
+<meta name="description" content="Work out the real cost of a 3D print: filament, electricity, printer and equipment wear, packaging, failed prints, fixed costs and sales channel fees. A worked example, and the .3mf calculator in the SpoolFarm Android app.">
 <link rel="stylesheet" href="/assets/site.css">
 <!--SF:META-->
 <script>document.documentElement.classList.add('js')</script>
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
 <meta property="og:title" content="3D printing cost calculator — what a print really costs | SpoolFarm">
-<meta property="og:description" content="Work out the real cost of a 3D print: filament, electricity, printer depreciation, labour, packaging, failed prints and marketplace fees. A worked example, and the calculator in the SpoolFarm Android app.">
+<meta property="og:description" content="Work out the real cost of a 3D print: filament, electricity, printer and equipment wear, packaging, failed prints, fixed costs and sales channel fees. A worked example, and the .3mf calculator in the SpoolFarm Android app.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/calculator/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -30,10 +30,10 @@
 <meta property="og:locale:alternate" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="3D printing cost calculator — what a print really costs | SpoolFarm">
-<meta name="twitter:description" content="Work out the real cost of a 3D print: filament, electricity, printer depreciation, labour, packaging, failed prints and marketplace fees. A worked example, and the calculator in the SpoolFarm Android app.">
+<meta name="twitter:description" content="Work out the real cost of a 3D print: filament, electricity, printer and equipment wear, packaging, failed prints, fixed costs and sales channel fees. A worked example, and the .3mf calculator in the SpoolFarm Android app.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/calculator/","mainEntity":[{"@type":"Question","name":"How is the cost per gram worked out?","acceptedAnswer":{"@type":"Answer","text":"From the spool you actually used: its purchase price divided by its net weight. Two spools of the same material bought at different prices stay different in the app, so a lucky purchase does not silently inflate the margin on everything else."}},{"@type":"Question","name":"Does it count purge and waste?","acceptedAnswer":{"@type":"Answer","text":"Yes. Purge, prime line and the skirt are entered as a separate weight, because on a multi-colour print they can outweigh the part itself."}},{"@type":"Question","name":"Can it price an order of several different models?","acceptedAnswer":{"@type":"Answer","text":"Yes. An order with several models is costed as a single job: each model keeps its own weight, print time and preview image, and the fixed parts of the order — packaging, labour, delivery — are counted once, not once per model."}},{"@type":"Question","name":"Does the calculator work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is no SpoolFarm server and no account: the calculation happens on the phone, and your prices never leave it."}},{"@type":"Question","name":"Do I have to pay to use it?","acceptedAnswer":{"@type":"Answer","text":"The app installs free from Google Play. Full use is covered by a subscription, or by a one-time lifetime purchase; a free trial is offered to new subscribers who are eligible for it on Google Play. Prices are shown before purchase and differ by country."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"en","description":"Work out the real cost of a 3D print: filament, electricity, printer depreciation, labour, packaging, failed prints and marketplace fees. A worked example, and the calculator in the SpoolFarm Android app.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/01-dashboard.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/calculator/","mainEntity":[{"@type":"Question","name":"How is the cost per gram worked out?","acceptedAnswer":{"@type":"Answer","text":"From the spool you actually used: its purchase price divided by its net weight. Two spools of the same material bought at different prices stay different in the app, so a lucky purchase does not silently inflate the margin on everything else."}},{"@type":"Question","name":"Does it count purge and waste?","acceptedAnswer":{"@type":"Answer","text":"Yes. Purge, prime line and the skirt are entered as a separate weight, because on a multi-colour print they can outweigh the part itself."}},{"@type":"Question","name":"Can it price an order of several different models?","acceptedAnswer":{"@type":"Answer","text":"Yes. An order with several models is costed as a single job: each model keeps its own weight, print time and preview image, and the fixed parts of the order — packaging and delivery — are counted once, not once per model."}},{"@type":"Question","name":"Does the calculator work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is no SpoolFarm server and no account: the calculation happens on the phone, and your prices never leave it."}},{"@type":"Question","name":"Do I have to pay to use it?","acceptedAnswer":{"@type":"Answer","text":"The app installs free from Google Play. Full use is covered by a monthly or yearly subscription, or by a one-time Lifetime purchase; new subscribers who are eligible get a 14-day free trial on Google Play. Prices are shown before purchase and differ by country."}},{"@type":"Question","name":"Does it include my own time or taxes?","acceptedAnswer":{"@type":"Answer","text":"Not as cost lines. The calculator counts filament, electricity, printer and equipment wear, failure rate, packaging and accessories, and monthly fixed costs, then prices each sales channel. The tax rate is used only on PDF invoices."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"en","description":"Work out the real cost of a 3D print: filament, electricity, printer and equipment wear, packaging, failed prints, fixed costs and sales channel fees. A worked example, and the .3mf calculator in the SpoolFarm Android app.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/v11-01-printers.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/"},{"@type":"ListItem","position":2,"name":"3D printing cost calculator","item":"https://spoolfarm.ikkadoes.com/calculator/"}]}</script>
 <!--SF:/META-->
 </head>
@@ -66,9 +66,7 @@
     <div>
       <span class="badge"><span class="dot"></span>Android 12+ · on Google Play</span>
       <h1>3D printing cost calculator</h1>
-      <p class="lead">Filament is the part everyone counts, and it is rarely half the bill.
-      Electricity, the printer wearing out, your own time, packaging and the prints that
-      failed all end up in the price — or they end up in your pocket, negative.</p>
+      <p class="lead">Filament is the part everyone counts, and it is rarely half the bill. Electricity, the printer wearing out, packaging, monthly fixed costs and the prints that failed all end up in the price — or they end up in your pocket, negative.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Get it on Google Play</a>
         <a class="btn btn-ghost" href="/tour/">See the product tour</a>
@@ -76,8 +74,8 @@
     </div>
     <div class="shot">
       <div class="phone">
-        <img src="/tour/shots/01-dashboard.jpg" width="1220" height="2712"
-             alt="SpoolFarm on a phone: printer tiles with status, progress and temperatures">
+        <img src="/tour/shots/v11-05-calculator.jpg" width="672" height="1495"
+             alt="SpoolFarm calculation: cost per unit, retail and wholesale price, net profit, and pricing per sales channel">
       </div>
     </div>
   </section>
@@ -90,42 +88,31 @@
     <div class="grid">
       <div class="card">
         <h3>Filament</h3>
-        <p>Model weight plus purge and the skirt, priced from what the spool actually cost
-        you — not from the shop's price per kilo today.</p>
+        <p>Model weight with the purge weight shown separately, priced from what the spool actually cost you — not from the shop's price per kilo today.</p>
       </div>
       <div class="card">
         <h3>Electricity</h3>
-        <p>Average draw of the printer multiplied by print time and your tariff. Small per
-        print, visible per month, and it grows with every heated bed you add.</p>
+        <p>Average draw of the printer multiplied by print time and your tariff. Small per print, visible per month, and it grows with every heated bed you add.</p>
       </div>
       <div class="card">
-        <h3>Machine depreciation</h3>
-        <p>The printer has a working life in hours. Every hour of printing spends part of
-        the money it cost, and that is a real expense, not an accounting trick.</p>
+        <h3>Printer and equipment wear</h3>
+        <p>The printer and its equipment have a working life in hours. Every hour of printing spends part of the money they cost, and that is a real expense, not an accounting trick.</p>
       </div>
       <div class="card">
-        <h3>Your labour</h3>
-        <p>Slicing, removing supports, sanding, packing. The part of the job nobody counts,
-        and the reason a €5 print can lose money.</p>
-      </div>
-      <div class="card">
-        <h3>Packaging</h3>
+        <h3>Packaging and accessories</h3>
         <p>Box, bag, tape, filler and the label. Cheap per unit, decisive on a run of fifty.</p>
       </div>
       <div class="card">
         <h3>Failure rate</h3>
-        <p>A share of prints will warp, come loose or run out of filament. If nothing in the
-        price covers them, the successful prints pay for them silently.</p>
+        <p>A share of prints will warp, come loose or run out of filament. If nothing in the price covers them, the successful prints pay for them silently.</p>
       </div>
       <div class="card">
-        <h3>Marketplace fees</h3>
-        <p>Commission, shipping, card processing and advertising. The customer pays a price;
-        what reaches you is a different number.</p>
+        <h3>Sales channel fees</h3>
+        <p>Commission, card fees, shipping, advertising and a fixed order fee, set per channel. The customer pays a price; what reaches you is a different number.</p>
       </div>
       <div class="card">
         <h3>Fixed monthly costs</h3>
-        <p>Rent, subscriptions, storage. Spread over the units you print in a month, they
-        turn into a few cents each — and into the difference at the end of the year.</p>
+        <p>Rent, subscriptions, storage. Spread over the units you print in a month, they turn into a few cents each — and into the difference at the end of the year.</p>
       </div>
     </div>
   </section>
@@ -141,18 +128,29 @@
       cost €22 per kilogram, so the material is <strong>€4.22</strong>.</p>
       <p><strong>Electricity.</strong> 120 W average over 7.33 hours is 0.88 kWh. At €0.18
       per kWh that is <strong>€0.16</strong>.</p>
-      <p><strong>Depreciation.</strong> A €450 printer with a 4000-hour working life spends
+      <p><strong>Printer wear.</strong> A €450 printer with a 4000-hour working life spends
       €0.11 an hour, so this job spends <strong>€0.82</strong>.</p>
-      <p><strong>Labour.</strong> 15 minutes of handling at €12 an hour is
-      <strong>€3.00</strong> — usually the second largest line, and the one left out of most
-      spreadsheets.</p>
       <p><strong>Packaging.</strong> Box, filler and label: <strong>€0.60</strong>.</p>
-      <p><strong>Subtotal: €8.80.</strong> With a 7 % failure allowance the cost of one
-      delivered part is <strong>€9.42</strong>.</p>
+      <p><strong>Subtotal: €5.80.</strong> With a 7 % failure allowance the cost of one
+      delivered part is <strong>€6.21</strong>.</p>
       <p style="margin:0"><strong>The sale.</strong> At €19.90 the marketplace takes 12 %
       commission and the card 3 %, together €2.99. What is left is
-      <strong>€7.49</strong> — a 37 % margin. Price the same part from filament alone and
-      you would have called €6 a good deal, and lost money on every single one.</p>
+      <strong>€10.70</strong> — a 54 % margin. Price the same part from filament alone and
+      €6 would look like a good deal, while it loses money on every single one.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>From a .3mf file to a price per channel</h2>
+    </div>
+    <div class="callout">
+      <p><strong>Start from the file.</strong> The calculator parses a .3mf, and one calculation can hold several models,
+      each with its own weight and print time.</p>
+      <p><strong>Price every channel.</strong> Save sales channel profiles — commission, card fees, shipping, advertising,
+      a fixed order fee — and see markup, profit and the break-even price for each of them side by side.</p>
+      <p style="margin:0"><strong>Keep the books.</strong> Orders can carry several items, statuses, discounts and deadlines.
+      PDF invoices use your business details and tax rate; the tax rate is not a line of the calculation.</p>
     </div>
   </section>
 
@@ -187,18 +185,17 @@
     multi-colour print they can outweigh the part itself.</p>
 
     <h3 class="q">Can it price an order of several different models?</h3>
-    <p>Yes. An order with several models is costed as a single job: each model keeps its own
-    weight, print time and preview image, and the fixed parts of the order — packaging,
-    labour, delivery — are counted once, not once per model.</p>
+    <p>Yes. An order with several models is costed as a single job: each model keeps its own weight, print time and preview image, and the fixed parts of the order — packaging and delivery — are counted once, not once per model.</p>
 
     <h3 class="q">Does the calculator work offline?</h3>
     <p>Yes. There is no SpoolFarm server and no account: the calculation happens on the
     phone, and your prices never leave it.</p>
 
     <h3 class="q">Do I have to pay to use it?</h3>
-    <p>The app installs free from Google Play. Full use is covered by a subscription, or by
-    a one-time lifetime purchase; a free trial is offered to new subscribers who are
-    eligible for it on Google Play. Prices are shown before purchase and differ by country.</p>
+    <p>The app installs free from Google Play. Full use is covered by a monthly or yearly subscription, or by a one-time Lifetime purchase; new subscribers who are eligible get a 14-day free trial on Google Play. Prices are shown before purchase and differ by country.</p>
+
+    <h3 class="q">Does it include my own time or taxes?</h3>
+    <p>Not as cost lines. The calculator counts filament, electricity, printer and equipment wear, failure rate, packaging and accessories, and monthly fixed costs, then prices each sales channel. The tax rate is used only on PDF invoices.</p>
   </section>
 
   <section class="section">

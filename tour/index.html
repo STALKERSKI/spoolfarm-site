@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpoolFarm: filament inventory and real 3D printing costs — product tour</title>
-<meta name="description" content="SpoolFarm screen by screen: filament inventory with automatic write-off, print costing that includes electricity and depreciation, orders and invoices, Bambu Lab and Klipper control without the cloud.">
+<title>SpoolFarm: printers, NFC filament inventory and real 3D printing costs — product tour</title>
+<meta name="description" content="SpoolFarm screen by screen: multi-brand printer monitoring, NFC filament inventory, K-profiles, print costing with per-channel pricing, orders and invoices, Bambu Lab and Klipper control without the cloud.">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/tour.css">
 <!--SF:META-->
@@ -20,8 +20,8 @@
 <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
-<meta property="og:title" content="SpoolFarm: filament inventory and real 3D printing costs — product tour">
-<meta property="og:description" content="SpoolFarm screen by screen: filament inventory with automatic write-off, print costing that includes electricity and depreciation, orders and invoices, Bambu Lab and Klipper control without the cloud.">
+<meta property="og:title" content="SpoolFarm: printers, NFC filament inventory and real 3D printing costs — product tour">
+<meta property="og:description" content="SpoolFarm screen by screen: multi-brand printer monitoring, NFC filament inventory, K-profiles, print costing with per-channel pricing, orders and invoices, Bambu Lab and Klipper control without the cloud.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/tour/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -30,10 +30,10 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SpoolFarm: filament inventory and real 3D printing costs — product tour">
-<meta name="twitter:description" content="SpoolFarm screen by screen: filament inventory with automatic write-off, print costing that includes electricity and depreciation, orders and invoices, Bambu Lab and Klipper control without the cloud.">
+<meta name="twitter:title" content="SpoolFarm: printers, NFC filament inventory and real 3D printing costs — product tour">
+<meta name="twitter:description" content="SpoolFarm screen by screen: multi-brand printer monitoring, NFC filament inventory, K-profiles, print costing with per-channel pricing, orders and invoices, Bambu Lab and Klipper control without the cloud.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/"},{"@type":"ListItem","position":2,"name":"SpoolFarm: filament inventory and real 3D printing costs","item":"https://spoolfarm.ikkadoes.com/tour/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/"},{"@type":"ListItem","position":2,"name":"SpoolFarm: printers, NFC filament inventory and real 3D printing costs","item":"https://spoolfarm.ikkadoes.com/tour/"}]}</script>
 <!--SF:/META-->
 </head>
 <body>
@@ -64,7 +64,7 @@
     <span class="badge"><span class="dot"></span>Android 12+ · on Google Play</span>
     <h1>Your print farm's control room, in your pocket</h1>
     <p class="lead">Filament inventory, honest costing, customer orders and live printer
-    control. Ten screens, one app, not a single server.</p>
+    control. Eleven screens, one app, not a single server.</p>
     <div class="cta noprint">
       <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Get it on Google Play</a>
       <a class="btn btn-ghost" href="/calculator/">Cost calculator</a>
@@ -82,7 +82,7 @@
     <a href="#money">Money</a>
     <a href="#orders">Orders</a>
     <a href="#printers">Printers</a>
-    <a href="#more">Five more screens</a>
+    <a href="#more">Six more screens</a>
     <a href="#compare">Comparison</a>
     <a href="#privacy">Privacy</a>
     <a href="#test">Testing</a>
@@ -106,12 +106,9 @@
     order.</p>
 
     <div class="stats reveal">
-      <div class="stat"><span class="n">5</span><span class="t">printer ecosystems in one
-        list: Bambu Lab, Klipper, OctoPrint, Prusa, Duet</span></div>
-      <div class="stat"><span class="n">0</span><span class="t">servers, accounts, analytics
-        and ads — your data never leaves the phone</span></div>
-      <div class="stat"><span class="n">5</span><span class="t">cost items your slicer never
-        sees: plastic, electricity, depreciation, labour, failure rate</span></div>
+      <div class="stat"><span class="n">6</span><span class="t">printer protocols in one list: Bambu Lab, Klipper, OctoPrint, PrusaLink, Duet, Repetier</span></div>
+      <div class="stat"><span class="n">0</span><span class="t">SpoolFarm servers, accounts, analytics and ads — data leaves the phone only through integrations you set up</span></div>
+      <div class="stat"><span class="n">48,800+</span><span class="t">filaments in the offline catalog: 201 brands, 108 materials, 14,500+ barcodes</span></div>
     </div>
   </section>
 
@@ -123,8 +120,8 @@
 
     <article class="feature reveal" id="farm">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/01-dashboard.jpg" width="1220" height="2712" loading="lazy"
-             alt="SpoolFarm dashboard: four printer tiles with status, progress and temperatures">
+        <img src="/tour/shots/v11-01-printers.jpg" width="672" height="1495" loading="lazy"
+             alt="SpoolFarm printer list: Bambu Lab X1C, Bambu Lab A1 and Voron 2.4 printing, with progress, temperatures and pause and stop buttons">
       </div></div>
       <div class="say">
         <p class="kicker">Farm overview</p>
@@ -133,7 +130,8 @@
         see at a glance who is printing, who is idle and where something went wrong.</p>
         <ul>
           <li><strong>Status, progress and temperatures</strong> for nozzle, bed and chamber</li>
-          <li><strong>Bambu Lab over your LAN</strong>, no cloud account required</li>
+          <li><strong>Bambu Lab over your LAN</strong>, no cloud account required — or Bambu Cloud</li>
+          <li>Bambu, Klipper with built-in Mainsail and Fluidd, OctoPrint, PrusaLink, Duet and Repetier in one list</li>
           <li>Pause, cancel and jump into control straight from the tile</li>
         </ul>
       </div>
@@ -141,8 +139,8 @@
 
     <article class="feature flip reveal" id="inventory">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/02-spools.jpg" width="1220" height="2712" loading="lazy"
-             alt="Filament inventory: spool list with remaining weight and a low-stock warning">
+        <img src="/tour/shots/v11-04-stock.jpg" width="672" height="1495" loading="lazy"
+             alt="Stock list: 13 spools, 6,919 g in stock, 2 low, filters by material and a purchase forecast">
       </div></div>
       <div class="say">
         <p class="kicker">Inventory</p>
@@ -150,31 +148,28 @@
         <p>The remaining weight drops by itself when a print completes. Nothing to enter by
         hand — that is exactly where spreadsheets usually die.</p>
         <ul>
-          <li><strong>A forecast, not just a number:</strong> “TPU, 84 g left — about
-          10 days”</li>
-          <li>Per-spool low-stock threshold</li>
+          <li><strong>A forecast, not just a number:</strong> “TPU, 84 g left — about 10 days”</li>
+          <li>Per-spool low-stock threshold and low-stock alerts</li>
           <li>Search and filters by material, sorting by what is left</li>
-          <li><strong>Barcodes and NFC tags</strong> for fast stocktaking</li>
+          <li><strong>Barcodes, QR and NFC tags</strong>, backed by an offline catalog of 48,800+ filaments</li>
         </ul>
       </div>
     </article>
 
     <article class="feature reveal" id="money">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/04-calculator.jpg" width="1220" height="2712" loading="lazy"
-             alt="Cost calculator: three models with cost per unit, price and profit">
+        <img src="/tour/shots/v11-05-calculator.jpg" width="672" height="1495" loading="lazy"
+             alt="Calculation with per-channel pricing: cost per unit, retail, wholesale and Etsy prices with net profit">
       </div></div>
       <div class="say">
         <p class="kicker">Money</p>
         <h3>Cost, not grams</h3>
-        <p>A slicer only knows about plastic. Profit is eaten by the items it never sees:
-        electricity, printer wear, your labour and the share of failed prints.</p>
+        <p>A slicer only knows about plastic. Profit is eaten by the items it never sees: electricity, printer and equipment wear, packaging, monthly fixed costs and the share of failed prints.</p>
         <ul>
-          <li><strong>Quote before you print</strong> — so you name a price deliberately,
-          not by feel</li>
-          <li>Cost, price and profit per line item, immediately</li>
-          <li>Several models in one calculation</li>
-          <li>Filament priced from <strong>the actual spool you will use</strong></li>
+          <li><strong>Quote before you print</strong> — so you name a price deliberately, not by feel</li>
+          <li><strong>Pricing per sales channel:</strong> commission, card fees, shipping, advertising, fixed order fee</li>
+          <li>Markup, profit and break-even price, with several models in one calculation</li>
+          <li>Filament priced from <strong>the actual spool you will use</strong>, purge weight shown separately</li>
         </ul>
       </div>
     </article>
@@ -215,17 +210,13 @@
           </tbody>
         </table>
       </div>
-      <p class="note">These are the same three rows shown in the screenshot above. On the left
-      is everything your slicer will tell you. The right-hand half only appears once
-      electricity, printer depreciation, labour and the failure rate have been accounted for.
-      The amounts are illustrative — they come from the demo farm, not from anyone's real
-      production.</p>
+      <p class="note">These rows are illustrative: they come from the demo farm, not from anyone's real production. On the left is everything your slicer will tell you. The right-hand half only appears once electricity, printer and equipment wear, packaging, fixed costs and the failure rate have been accounted for.</p>
     </div>
 
     <article class="feature flip reveal" id="orders">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/05-orders.jpg" width="1220" height="2712" loading="lazy"
-             alt="Order list: active orders, €1522 revenue, €956.50 profit">
+        <img src="/tour/shots/v11-06-orders.jpg" width="672" height="1495" loading="lazy"
+             alt="Order list: 3 active orders, €1,522 revenue, €956.50 profit, with status filters">
       </div></div>
       <div class="say">
         <p class="kicker">Orders</p>
@@ -233,9 +224,9 @@
         <p>The summary on top covers every order: how much is in progress, how much it brought
         in and how much of that survives the cost of making it.</p>
         <ul>
-          <li>Line items, quantity, price, customer</li>
-          <li>Filters by stage: new, in progress, ready, shipped</li>
-          <li><strong>PDF invoice</strong> with your own business details</li>
+          <li>Multi-item orders with quantity, price, customer, statuses, discounts and deadlines</li>
+          <li>Filters by stage: all, in work, urgent, ready, archive</li>
+          <li><strong>PDF invoice</strong> with your business details and tax rate</li>
           <li>Packaging is written off from stock and folded into the cost</li>
         </ul>
       </div>
@@ -264,25 +255,38 @@
 
   <section class="section pagebreak" id="more">
     <div class="section-head">
-      <h2>And five more screens</h2>
+      <h2>And six more screens</h2>
       <p class="sub">The ones you need less often, but without which the picture does not add up.</p>
     </div>
 
     <div class="gallery">
       <div class="tile reveal">
-        <div class="phone"><img src="/tour/shots/03-spool-card.jpg" width="1220" height="2712"
-          loading="lazy" alt="Spool card: 46 percent, 468 of 1000 grams, material, storage location, batch number"></div>
+        <div class="phone"><img src="/tour/shots/v11-02-nfc-tag.jpg" width="672" height="1495"
+          loading="lazy" alt="Bambu Lab RFID tag read result: PLA Matte Mandarin Orange, 1000 g, temperatures and drying 55 °C for 8 h"></div>
         <div>
-          <h3>Spool card</h3>
-          <p>Not “blue PLA”, but the full history of one spool.</p>
+          <h3>NFC tag read</h3>
+          <p>Tap a Bambu Lab spool and the tag says what it is.</p>
           <ul>
-            <li>Grams and percent left, <strong>storage location and batch</strong></li>
-            <li>Price per kilogram and value of what remains</li>
-            <li>Every print made from it, with its consumption</li>
+            <li>Material, colour, net weight, temperatures and drying from the <strong>RFID tag</strong></li>
+            <li><strong>Add to stock</strong> or bind the tag to an existing spool</li>
+            <li>Read-only: scanning never changes the remaining weight</li>
           </ul>
         </div>
       </div>
 
+      <div class="tile reveal">
+        <div class="phone"><img src="/tour/shots/v11-03-new-spool.jpg" width="672" height="1495"
+          loading="lazy" alt="New spool form: manufacturer chips with Bambu Lab selected, PLA Matte, colour name Mandarin Orange and its hex code"></div>
+        <div>
+          <h3>New spool</h3>
+          <p>Pick from the catalog instead of filling a blank form.</p>
+          <ul>
+            <li><strong>Manufacturer chips</strong> from an offline catalog of 48,800+ filaments</li>
+            <li>Material and finish: PLA, PETG, ABS, ASA, TPU, Silk, Matte…</li>
+            <li>Colour name with its hex</li>
+          </ul>
+        </div>
+      </div>
       <div class="tile reveal">
         <div class="phone"><img src="/tour/shots/06-reports.jpg" width="1220" height="2712"
           loading="lazy" alt="Reports: 37 completed prints, 2 failed, 94 percent success rate, consumption and profit"></div>
@@ -365,7 +369,7 @@
         </thead>
         <tbody>
           <tr><td>Printers of different brands in one list</td>
-              <td class="us yes">Yes, 5 ecosystems</td><td class="no">Bambu only</td>
+              <td class="us yes">Yes, 6 protocols</td><td class="no">Bambu only</td>
               <td class="no">Klipper only</td><td class="no">OctoPrint only</td></tr>
           <tr><td>Filament inventory with weight and price</td>
               <td class="us yes">Yes</td><td class="no">No</td>
@@ -426,11 +430,13 @@
             <h3>Inventory</h3>
             <ul>
               <li>Spools tracked to the gram</li>
-              <li>Automatic write-off after printing</li>
-              <li>Low-stock threshold and day forecast</li>
-              <li>Barcodes and NFC</li>
-              <li>Fast stocktaking</li>
-              <li>Spoolman: server or local</li>
+              <li>Automatic write-off from the print ledger</li>
+              <li>Low-stock alerts and day forecast</li>
+              <li>Offline catalog: 48,800+ filaments, 201 brands, 14,500+ GTIN barcodes</li>
+              <li>Reads Bambu Lab RFID (NXP phones or XIXEI X7) and OpenPrintTag</li>
+              <li>Writes NDEF tags: web+spoolman, OpenTag3D on NTAG213</li>
+              <li>Barcode and QR scanner, PDF sheets of QR labels</li>
+              <li>Spoolman integration</li>
               <li>CSV import and export</li>
             </ul>
           </div>
@@ -438,11 +444,13 @@
             <h3>Money</h3>
             <ul>
               <li>Cost of every print</li>
-              <li>Electricity and depreciation</li>
-              <li>Labour and failure rate</li>
-              <li>Calculator before printing</li>
-              <li>Multi-model calculation</li>
-              <li>Price and margin</li>
+              <li>.3mf parsing and multi-model calculation</li>
+              <li>Filament (purge shown separately), electricity</li>
+              <li>Printer and equipment wear, failure rate</li>
+              <li>Packaging, accessories, monthly fixed costs</li>
+              <li>Sales channel profiles</li>
+              <li>Markup, profit and break-even price</li>
+              <li>Double-entry books: 20 accounts, P&amp;L, payback, depreciation, 34 currencies</li>
             </ul>
           </div>
           <div class="card">
@@ -458,13 +466,15 @@
           <div class="card">
             <h3>Printers</h3>
             <ul>
-              <li>Bambu Lab over LAN</li>
-              <li>Klipper / Moonraker</li>
-              <li>OctoPrint, Prusa, Duet</li>
-              <li>Status, temperatures, progress</li>
-              <li>Camera</li>
-              <li>G-code console</li>
-              <li>Interactive Klipper macros</li>
+              <li>Bambu Lab over LAN or Cloud, 14 models</li>
+              <li>AMS, AMS Lite, AMS 2 Pro, AMS HT</li>
+              <li>Klipper / Moonraker with Mainsail and Fluidd</li>
+              <li>OctoPrint, PrusaLink, Duet, Repetier</li>
+              <li>FTPS files, timelapses, skip objects</li>
+              <li>1,900+ offline HMS and print error codes</li>
+              <li>Cameras: RTSPS, JPEG or custom URL</li>
+              <li>Glance widget, ongoing notification, Android 16 Live Updates</li>
+              <li>G-code console and interactive Klipper macros</li>
             </ul>
           </div>
           <div class="card">
@@ -503,7 +513,8 @@
               <li>Bed cleaning, extruder inspection</li>
               <li>Belt tension, Z-axis lubrication</li>
               <li>Overdue tasks called out</li>
-              <li>K-factor profiles</li>
+              <li>K-profiles and Pressure Advance per printer and nozzle</li>
+              <li>Calibration passport with 11 parameters</li>
             </ul>
           </div>
           <div class="card">

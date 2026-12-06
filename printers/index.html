@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>One app for Klipper, Bambu Lab and OctoPrint printers | SpoolFarm</title>
-<meta name="description" content="Monitor and control every 3D printer from one Android app: Klipper/Moonraker, Bambu Lab over LAN, OctoPrint, Prusa Connect, Duet and Repetier. Live status, camera, G-code console, calibration macros.">
+<title>Multi-brand 3D printer monitor: Bambu Lab, Klipper, OctoPrint | SpoolFarm</title>
+<meta name="description" content="Monitor and control every 3D printer from one Android app: Bambu Lab over LAN or cloud, Klipper/Moonraker with Mainsail and Fluidd, OctoPrint, PrusaLink, Duet and Repetier. Cameras, widget, Telegram and 1,900+ offline error codes.">
 <link rel="stylesheet" href="/assets/site.css">
 <!--SF:META-->
 <script>document.documentElement.classList.add('js')</script>
@@ -19,8 +19,8 @@
 <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
-<meta property="og:title" content="One app for Klipper, Bambu Lab and OctoPrint printers | SpoolFarm">
-<meta property="og:description" content="Monitor and control every 3D printer from one Android app: Klipper/Moonraker, Bambu Lab over LAN, OctoPrint, Prusa Connect, Duet and Repetier. Live status, camera, G-code console, calibration macros.">
+<meta property="og:title" content="Multi-brand 3D printer monitor: Bambu Lab, Klipper, OctoPrint | SpoolFarm">
+<meta property="og:description" content="Monitor and control every 3D printer from one Android app: Bambu Lab over LAN or cloud, Klipper/Moonraker with Mainsail and Fluidd, OctoPrint, PrusaLink, Duet and Repetier. Cameras, widget, Telegram and 1,900+ offline error codes.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/printers/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -29,12 +29,12 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="One app for Klipper, Bambu Lab and OctoPrint printers | SpoolFarm">
-<meta name="twitter:description" content="Monitor and control every 3D printer from one Android app: Klipper/Moonraker, Bambu Lab over LAN, OctoPrint, Prusa Connect, Duet and Repetier. Live status, camera, G-code console, calibration macros.">
+<meta name="twitter:title" content="Multi-brand 3D printer monitor: Bambu Lab, Klipper, OctoPrint | SpoolFarm">
+<meta name="twitter:description" content="Monitor and control every 3D printer from one Android app: Bambu Lab over LAN or cloud, Klipper/Moonraker with Mainsail and Fluidd, OctoPrint, PrusaLink, Duet and Repetier. Cameras, widget, Telegram and 1,900+ offline error codes.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/printers/","mainEntity":[{"@type":"Question","name":"Do I need a cloud account for Bambu Lab?","acceptedAnswer":{"@type":"Answer","text":"No. LAN mode works with the access code from the printer's screen. If the printer reports an authentication error, it is almost always the access code, not the network."}},{"@type":"Question","name":"Does it work outside my home network?","acceptedAnswer":{"@type":"Answer","text":"Yes, through your own VPN or Tailscale — the app talks to the address you give it. There is no SpoolFarm server in the middle, which is also why we cannot see your printers."}},{"@type":"Question","name":"Will it eat my mobile data?","acceptedAnswer":{"@type":"Answer","text":"Bambu printers push around 13 KB every second or so on their own and that rate is not adjustable, which adds up on a metered connection. There is a mobile-data saver for exactly this."}},{"@type":"Question","name":"Does watching printers drain the battery?","acceptedAnswer":{"@type":"Answer","text":"It did, and that was fixed: background use dropped from about 21 % to 4–6 % of the app's share. The cause was not the monitoring itself but repeated decryption of stored settings on every update."}},{"@type":"Question","name":"Can it spot a failed print?","acceptedAnswer":{"@type":"Answer","text":"Yes, with your own self-hosted Obico ML server. Frames go to the address you configure and nowhere else."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/printers/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"en","description":"Monitor and control every 3D printer from one Android app: Klipper/Moonraker, Bambu Lab over LAN, OctoPrint, Prusa Connect, Duet and Repetier. Live status, camera, G-code console, calibration macros.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/01-dashboard.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/"},{"@type":"ListItem","position":2,"name":"One app for Klipper, Bambu Lab and OctoPrint printers","item":"https://spoolfarm.ikkadoes.com/printers/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/printers/","mainEntity":[{"@type":"Question","name":"Do I need a cloud account for Bambu Lab?","acceptedAnswer":{"@type":"Answer","text":"No. LAN mode works with the access code from the printer's screen. If the printer reports an authentication error, it is almost always the access code, not the network."}},{"@type":"Question","name":"Does it work outside my home network?","acceptedAnswer":{"@type":"Answer","text":"Yes, through your own VPN or Tailscale — the app talks to the address you give it. There is no SpoolFarm server in the middle, which is also why we cannot see your printers."}},{"@type":"Question","name":"Will it eat my mobile data?","acceptedAnswer":{"@type":"Answer","text":"Bambu printers push around 13 KB every second or so on their own and that rate is not adjustable, which adds up on a metered connection. There is a mobile-data saver for exactly this."}},{"@type":"Question","name":"Does watching printers drain the battery?","acceptedAnswer":{"@type":"Answer","text":"It did, and that was fixed: background use dropped from about 21 % to 4–6 % of the app's share. The cause was not the monitoring itself but repeated decryption of stored settings on every update."}},{"@type":"Question","name":"Can it spot a failed print?","acceptedAnswer":{"@type":"Answer","text":"Yes, with your own self-hosted Obico ML server. Frames go to the address you configure and nowhere else."}},{"@type":"Question","name":"Does the camera work in Bambu Cloud mode?","acceptedAnswer":{"@type":"Answer","text":"No. There is no camera view when a Bambu Lab printer is connected through the cloud. Use LAN mode if you want the camera."}},{"@type":"Question","name":"Is the empty-bed check AI?","acceptedAnswer":{"@type":"Answer","text":"No. The check before a queued print is a local comparison of camera images on your phone. Spaghetti detection is the AI part, and it runs on your own self-hosted Obico ML server."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/printers/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"en","description":"Monitor and control every 3D printer from one Android app: Bambu Lab over LAN or cloud, Klipper/Moonraker with Mainsail and Fluidd, OctoPrint, PrusaLink, Duet and Repetier. Cameras, widget, Telegram and 1,900+ offline error codes.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/v11-01-printers.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/"},{"@type":"ListItem","position":2,"name":"Multi-brand 3D printer monitor: Bambu Lab, Klipper, OctoPrint","item":"https://spoolfarm.ikkadoes.com/printers/"}]}</script>
 <!--SF:/META-->
 </head>
 <body>
@@ -66,9 +66,7 @@
     <div>
       <span class="badge"><span class="dot"></span>Android 12+ · on Google Play</span>
       <h1>Every printer in one list</h1>
-      <p class="lead">Four machines from three vendors should not mean four apps. Klipper,
-      Bambu Lab, OctoPrint, Prusa, Duet and Repetier report into the same screen — status,
-      temperatures, progress and camera.</p>
+      <p class="lead">Four machines from three vendors should not mean four apps. Bambu Lab, Klipper, OctoPrint, PrusaLink, Duet and Repetier report into the same screen — status, temperatures, progress and cameras. Bambu Lab over LAN needs no cloud account.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Get it on Google Play</a>
         <a class="btn btn-ghost" href="/tour/">Product tour</a>
@@ -76,8 +74,8 @@
     </div>
     <div class="shot">
       <div class="phone">
-        <img src="/tour/shots/01-dashboard.jpg" width="1220" height="2712"
-             alt="SpoolFarm dashboard: printers from different vendors in one list">
+        <img src="/tour/shots/v11-01-printers.jpg" width="672" height="1495"
+             alt="SpoolFarm printer list: Bambu Lab X1C, Bambu Lab A1 and Voron 2.4 in one list with progress and temperatures">
       </div>
     </div>
   </section>
@@ -88,24 +86,28 @@
     </div>
     <div class="grid">
       <div class="card">
+        <h3>Bambu Lab: LAN or Cloud</h3>
+        <p>14 models from X1 and P1 to A1 and H2. LAN mode needs only the access code from the printer — no cloud account. Bambu Cloud login is available if you prefer it; there is no camera view in cloud mode.</p>
+      </div>
+      <div class="card">
+        <h3>AMS, AMS Lite, AMS 2 Pro, AMS HT</h3>
+        <p>Humidity, temperature, load and unload, and drying — per unit. Spools are read from the RFID tags.</p>
+      </div>
+      <div class="card">
+        <h3>Files, timelapses, error codes</h3>
+        <p>FTPS file browser, timelapses, skip objects, and 1,900+ HMS and print error codes translated offline — the table is inside the app, so it works with no internet.</p>
+      </div>
+      <div class="card">
         <h3>Klipper and Moonraker</h3>
-        <p>Full status, G-code console and interactive calibration macros, including bed
-        screw adjustment with the real screw names from your config.</p>
+        <p>Built-in Mainsail and Fluidd, parametric macros, BED_MESH, SCREWS_TILT, QGL and Z_TILT, config backups and a job queue. Bed screws are shown with the real names from your config.</p>
       </div>
       <div class="card">
-        <h3>Bambu Lab over LAN</h3>
-        <p>X1, P1, A1 and H2 in LAN mode — no cloud account needed. The printer reports its
-        own model, so the app does not guess. Cloud login is available if you prefer it.</p>
+        <h3>OctoPrint, PrusaLink, Duet, Repetier</h3>
+        <p>The rest of the shelf, in the same list and the same accounting — no second app and no second spreadsheet.</p>
       </div>
       <div class="card">
-        <h3>OctoPrint</h3>
-        <p>Job status, temperatures and control through the API key, with the same
-        write-off of filament when a print ends.</p>
-      </div>
-      <div class="card">
-        <h3>Prusa Connect, Duet, Repetier</h3>
-        <p>The rest of the shelf, in the same list and the same accounting — no second app
-        and no second spreadsheet.</p>
+        <h3>Cameras, widget, live notification</h3>
+        <p>Live cameras over RTSPS, JPEG or your own URL with a full-screen view. A Glance home screen widget and an ongoing notification with ETA and layer, plus Android 16 Live Updates.</p>
       </div>
     </div>
   </section>
@@ -115,16 +117,16 @@
       <h2>What you can do from the phone</h2>
     </div>
     <div class="callout">
-      <p><strong>Watch.</strong> Status, nozzle and bed temperature, progress, time left,
-      and a camera view for each machine.</p>
-      <p><strong>Intervene.</strong> Pause, resume, cancel, send G-code from a console with
+      <p><strong>Watch.</strong> Status, nozzle and bed temperature, progress, time left, cameras, the home screen widget
+      and a notification that stays on the lock screen with ETA and layer.</p>
+      <p><strong>Intervene.</strong> Pause, resume, cancel, skip objects, send G-code from a console with
       history — the validator warns but never blocks, because Klipper macros are legitimate
       commands a strict parser would reject.</p>
-      <p><strong>Calibrate.</strong> Interactive macros walk through bed screws and other
-      routines instead of leaving you to retype coordinates.</p>
-      <p><strong>Be told.</strong> Telegram, Discord or your own webhook when a job finishes
-      or a printer errors out — with Bambu Lab error codes translated into plain language.</p>
-      <p style="margin:0"><strong>Recover.</strong> A smart plug can power-cycle a printer
+      <p><strong>Calibrate.</strong> Interactive macros walk through bed screws and other routines. K values and
+      Pressure Advance are stored per printer and nozzle, with a calibration passport.</p>
+      <p><strong>Be told.</strong> A Telegram bot with printer, queue, spool and AMS menus plus camera photos, Discord,
+      ntfy or your own webhook when a job finishes or a printer errors out — with Bambu Lab error codes translated into plain language.</p>
+      <p style="margin:0"><strong>Recover.</strong> A smart plug (Tasmota or webhook) can power-cycle a printer
       that has stopped answering, without a trip to the workshop.</p>
     </div>
   </section>
@@ -156,6 +158,12 @@
     <h3 class="q">Can it spot a failed print?</h3>
     <p>Yes, with your own self-hosted Obico ML server. Frames go to the address you
     configure and nowhere else.</p>
+
+    <h3 class="q">Does the camera work in Bambu Cloud mode?</h3>
+    <p>No. There is no camera view when a Bambu Lab printer is connected through the cloud. Use LAN mode if you want the camera.</p>
+
+    <h3 class="q">Is the empty-bed check AI?</h3>
+    <p>No. The check before a queued print is a local comparison of camera images on your phone. Spaghetti detection is the AI part, and it runs on your own self-hosted Obico ML server.</p>
   </section>
 
   <section class="section">

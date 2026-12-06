@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpoolFarm: облік філаменту та собівартість 3D-друку — огляд застосунку</title>
-<meta name="description" content="Як влаштований SpoolFarm екран за екраном: склад філаменту з автосписанням, собівартість друку з електрикою та амортизацією, замовлення та рахунки, керування Bambu Lab і Klipper без хмари.">
+<title>SpoolFarm: принтери, склад філаменту з NFC і собівартість 3D-друку — огляд застосунку</title>
+<meta name="description" content="Як влаштований SpoolFarm екран за екраном: моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі, собівартість друку з цінами за каналами, замовлення та рахунки, керування Bambu Lab і Klipper без хмари.">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/tour.css">
 <!--SF:META-->
@@ -20,8 +20,8 @@
 <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
-<meta property="og:title" content="SpoolFarm: облік філаменту та собівартість 3D-друку — огляд застосунку">
-<meta property="og:description" content="Як влаштований SpoolFarm екран за екраном: склад філаменту з автосписанням, собівартість друку з електрикою та амортизацією, замовлення та рахунки, керування Bambu Lab і Klipper без хмари.">
+<meta property="og:title" content="SpoolFarm: принтери, склад філаменту з NFC і собівартість 3D-друку — огляд застосунку">
+<meta property="og:description" content="Як влаштований SpoolFarm екран за екраном: моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі, собівартість друку з цінами за каналами, замовлення та рахунки, керування Bambu Lab і Klipper без хмари.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/tour/uk/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -30,10 +30,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SpoolFarm: облік філаменту та собівартість 3D-друку — огляд застосунку">
-<meta name="twitter:description" content="Як влаштований SpoolFarm екран за екраном: склад філаменту з автосписанням, собівартість друку з електрикою та амортизацією, замовлення та рахунки, керування Bambu Lab і Klipper без хмари.">
+<meta name="twitter:title" content="SpoolFarm: принтери, склад філаменту з NFC і собівартість 3D-друку — огляд застосунку">
+<meta name="twitter:description" content="Як влаштований SpoolFarm екран за екраном: моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі, собівартість друку з цінами за каналами, замовлення та рахунки, керування Bambu Lab і Klipper без хмари.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/uk/"},{"@type":"ListItem","position":2,"name":"SpoolFarm: облік філаменту та собівартість 3D-друку","item":"https://spoolfarm.ikkadoes.com/tour/uk/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/uk/"},{"@type":"ListItem","position":2,"name":"SpoolFarm: принтери, склад філаменту з NFC і собівартість 3D-друку","item":"https://spoolfarm.ikkadoes.com/tour/uk/"}]}</script>
 <!--SF:/META-->
 </head>
 <body>
@@ -63,7 +63,7 @@
     <span class="badge"><span class="dot"></span>Android 12+ · у Google Play</span>
     <h1>Диспетчерська ферми — в кишені</h1>
     <p class="lead">Склад філаменту, чесна собівартість, замовлення і живе керування
-    принтерами. Десять екранів, один застосунок, жодного сервера.</p>
+    принтерами. Одинадцять екранів, один застосунок, жодного сервера.</p>
     <div class="cta noprint">
       <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Встановити з Google Play</a>
       <a class="btn btn-ghost" href="/calculator/uk/">Калькулятор</a>
@@ -81,7 +81,7 @@
     <a href="#groshi">Гроші</a>
     <a href="#zamovlennya">Замовлення</a>
     <a href="#printery">Принтери</a>
-    <a href="#sche">Ще п'ять екранів</a>
+    <a href="#sche">Ще шість екранів</a>
     <a href="#porivnyannya">Порівняння</a>
     <a href="#pryvatnist">Приватність</a>
     <a href="#test">Тестування</a>
@@ -105,12 +105,9 @@
     кожному замовленню.</p>
 
     <div class="stats reveal">
-      <div class="stat"><span class="n">5</span><span class="t">екосистем принтерів в одному
-        списку: Bambu Lab, Klipper, OctoPrint, Prusa, Duet</span></div>
-      <div class="stat"><span class="n">0</span><span class="t">серверів, облікових записів,
-        аналітики і реклами — дані не залишають телефон</span></div>
-      <div class="stat"><span class="n">5</span><span class="t">статей собівартості, яких
-        не бачить слайсер: пластик, електрика, амортизація, робота, брак</span></div>
+      <div class="stat"><span class="n">6</span><span class="t">протоколів принтерів в одному списку: Bambu Lab, Klipper, OctoPrint, PrusaLink, Duet, Repetier</span></div>
+      <div class="stat"><span class="n">0</span><span class="t">серверів SpoolFarm, облікових записів, аналітики й реклами — дані йдуть лише в налаштовані вами інтеграції</span></div>
+      <div class="stat"><span class="n">48 800+</span><span class="t">філаментів в офлайн-каталозі: 201 бренд, 108 матеріалів, 14 500+ штрихкодів</span></div>
     </div>
   </section>
 
@@ -122,8 +119,8 @@
 
     <article class="feature reveal" id="ferma">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/01-dashboard.jpg" width="1220" height="2712" loading="lazy"
-             alt="Дашборд SpoolFarm: плитки чотирьох принтерів зі статусами, прогресом і температурами">
+        <img src="/tour/shots/v11-01-printers.jpg" width="672" height="1495" loading="lazy"
+             alt="Список принтерів SpoolFarm: Bambu Lab X1C, Bambu Lab A1 і Voron 2.4 у друці, з прогресом, температурами та кнопками паузи й зупинки">
       </div></div>
       <div class="say">
         <p class="kicker">Огляд ферми</p>
@@ -131,8 +128,9 @@
         <p>Принтери різних марок — в одному списку, а не в чотирьох застосунках. Одразу видно,
         хто друкує, хто вільний і де щось пішло не так.</p>
         <ul>
-          <li><strong>Статус, прогрес і температури</strong> сопла, столу і камери</li>
-          <li><strong>Bambu Lab по локальній мережі</strong>, без хмарного облікового запису</li>
+          <li><strong>Статус, прогрес і температури</strong> сопла, столу та камери</li>
+          <li><strong>Bambu Lab по локальній мережі</strong>, без хмарного облікового запису — або через Bambu Cloud</li>
+          <li>Bambu, Klipper із вбудованими Mainsail і Fluidd, OctoPrint, PrusaLink, Duet і Repetier в одному списку</li>
           <li>Пауза, скасування і перехід до керування прямо з плитки</li>
         </ul>
       </div>
@@ -140,8 +138,8 @@
 
     <article class="feature flip reveal" id="sklad">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/02-spools.jpg" width="1220" height="2712" loading="lazy"
-             alt="Склад філаменту: список котушок із залишком і попередженням про низький запас">
+        <img src="/tour/shots/v11-04-stock.jpg" width="672" height="1495" loading="lazy"
+             alt="Склад: 13 котушок, 6919 г у наявності, 2 на вичерпанні, фільтри за матеріалами та прогноз закупівлі">
       </div></div>
       <div class="say">
         <p class="kicker">Склад</p>
@@ -149,30 +147,28 @@
         <p>Залишок зменшується сам, коли друк завершився. Вносити витрату руками не потрібно —
         саме на цьому зазвичай і вмирають таблиці.</p>
         <ul>
-          <li><strong>Прогноз, а не просто залишок:</strong> «TPU, залишилось 84 г — приблизно
-          на 10 днів»</li>
-          <li>Поріг мінімального залишку на кожну котушку</li>
+          <li><strong>Прогноз, а не просто залишок:</strong> «TPU, лишилось 84 г — приблизно на 10 днів»</li>
+          <li>Поріг мінімального залишку на кожну котушку та попередження</li>
           <li>Пошук і фільтри за матеріалом, сортування за залишком</li>
-          <li><strong>Штрихкоди і NFC-мітки</strong>, швидка інвентаризація</li>
+          <li><strong>Штрихкоди, QR і NFC-мітки</strong> та офлайн-каталог із 48 800+ філаментів</li>
         </ul>
       </div>
     </article>
 
     <article class="feature reveal" id="groshi">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/04-calculator.jpg" width="1220" height="2712" loading="lazy"
-             alt="Калькулятор собівартості: три моделі із собівартістю, ціною і прибутком">
+        <img src="/tour/shots/v11-05-calculator.jpg" width="672" height="1495" loading="lazy"
+             alt="Розрахунок із цінами за каналами: собівартість одиниці, роздрібна, оптова й Etsy-ціна з чистим прибутком">
       </div></div>
       <div class="say">
         <p class="kicker">Гроші</p>
         <h3>Собівартість, а не грами</h3>
-        <p>Слайсер знає тільки пластик. Прибуток з'їдають статті, яких він не бачить:
-        електрика, знос принтера, робота і частка браку.</p>
+        <p>Слайсер знає лише пластик. Прибуток з'їдають статті, яких він не бачить: електрика, знос принтера й обладнання, пакування, щомісячні постійні витрати та частка браку.</p>
         <ul>
-          <li><strong>Розрахунок до друку</strong> — щоб називати ціну усвідомлено, а не «на око»</li>
-          <li>Собівартість, ціна і прибуток по кожній позиції одразу</li>
-          <li>Кілька моделей в одному розрахунку</li>
-          <li>Філамент рахується <strong>за реальною ціною конкретної котушки</strong></li>
+          <li><strong>Розрахунок до друку</strong> — щоб називати ціну свідомо, а не «на око»</li>
+          <li><strong>Ціна за каналами продажу:</strong> комісія, комісія за картку, доставка, реклама, фіксований збір за замовлення</li>
+          <li>Націнка, прибуток і ціна беззбитковості, кілька моделей в одному розрахунку</li>
+          <li>Філамент рахується <strong>за реальною ціною конкретної котушки</strong>, вага продувки показана окремо</li>
         </ul>
       </div>
     </article>
@@ -213,16 +209,13 @@
           </tbody>
         </table>
       </div>
-      <p class="note">Це ті самі три рядки, що на скриншоті вище. Зліва — все, що вам скаже
-      слайсер. Права половина з'являється тільки тоді, коли пораховані електрика,
-      амортизація принтера, робота і частка браку. Суми демонстраційні: вони з демо-ферми,
-      а не з чийогось реального виробництва.</p>
+      <p class="note">Рядки ілюстративні: вони з демо-ферми, а не з чийогось реального виробництва. Зліва — усе, що вам скаже слайсер. Права половина з'являється лише тоді, коли пораховані електрика, знос принтера й обладнання, пакування, постійні витрати та частка браку.</p>
     </div>
 
     <article class="feature flip reveal" id="zamovlennya">
       <div class="shot"><div class="phone">
-        <img src="/tour/shots/05-orders.jpg" width="1220" height="2712" loading="lazy"
-             alt="Список замовлень: активні замовлення, виручка 1522 євро, прибуток 956,50 євро">
+        <img src="/tour/shots/v11-06-orders.jpg" width="672" height="1495" loading="lazy"
+             alt="Список замовлень: 3 активні замовлення, виручка 1522 євро, прибуток 956,50 євро, фільтри за статусами">
       </div></div>
       <div class="say">
         <p class="kicker">Замовлення</p>
@@ -230,9 +223,9 @@
         <p>Зверху — зведення по всіх замовленнях: скільки в роботі, скільки принесли і скільки
         від цього залишилось після собівартості.</p>
         <ul>
-          <li>Позиції, кількість, ціна, замовник</li>
-          <li>Фільтри за стадіями: новий, у роботі, готовий, відвантажений</li>
-          <li><strong>Рахунок у PDF</strong> з вашими реквізитами</li>
+          <li>Замовлення з кількох позицій: кількість, ціна, замовник, статуси, знижки та терміни</li>
+          <li>Фільтри за стадіями: усі, в роботі, термінові, готові, архів</li>
+          <li><strong>Рахунок у PDF</strong> із вашими реквізитами та ставкою податку</li>
           <li>Пакування списується зі складу і входить у собівартість</li>
         </ul>
       </div>
@@ -261,25 +254,38 @@
 
   <section class="section pagebreak" id="sche">
     <div class="section-head">
-      <h2>І ще п'ять екранів</h2>
+      <h2>І ще шість екранів</h2>
       <p class="sub">Ті, що потрібні рідше, але без яких картина не сходиться.</p>
     </div>
 
     <div class="gallery">
       <div class="tile reveal">
-        <div class="phone"><img src="/tour/shots/03-spool-card.jpg" width="1220" height="2712"
-          loading="lazy" alt="Картка котушки: 46 відсотків, 468 грамів з 1000, матеріал, місце зберігання, номер партії"></div>
+        <div class="phone"><img src="/tour/shots/v11-02-nfc-tag.jpg" width="672" height="1495"
+          loading="lazy" alt="Результат читання RFID-мітки Bambu Lab: PLA Matte Mandarin Orange, 1000 г, температури та сушіння 55 °C 8 год"></div>
         <div>
-          <h3>Картка котушки</h3>
-          <p>Не «PLA синій», а повна історія однієї котушки.</p>
+          <h3>Читання NFC-мітки</h3>
+          <p>Піднесли телефон до котушки Bambu Lab — мітка розповіла, що це.</p>
           <ul>
-            <li>Залишок у грамах і відсотках, <strong>місце зберігання і партія</strong></li>
-            <li>Ціна за кілограм і вартість залишку</li>
-            <li>Історія друків з витратою по кожному</li>
+            <li>Матеріал, колір, вага нетто, температури та сушіння з <strong>RFID-мітки</strong></li>
+            <li><strong>Додати на склад</strong> або прив'язати мітку до наявної котушки</li>
+            <li>Лише читання: сканування не змінює залишок</li>
           </ul>
         </div>
       </div>
 
+      <div class="tile reveal">
+        <div class="phone"><img src="/tour/shots/v11-03-new-spool.jpg" width="672" height="1495"
+          loading="lazy" alt="Форма нової котушки: чипи виробників із вибраним Bambu Lab, PLA Matte, назва кольору Mandarin Orange і його hex-код"></div>
+        <div>
+          <h3>Нова котушка</h3>
+          <p>Вибір із каталогу замість порожньої форми.</p>
+          <ul>
+            <li><strong>Чипи виробників</strong> з офлайн-каталогу на 48 800+ філаментів</li>
+            <li>Матеріал і варіант: PLA, PETG, ABS, ASA, TPU, Silk, Matte…</li>
+            <li>Назва кольору та його hex</li>
+          </ul>
+        </div>
+      </div>
       <div class="tile reveal">
         <div class="phone"><img src="/tour/shots/06-reports.jpg" width="1220" height="2712"
           loading="lazy" alt="Звіти: 37 завершених друків, 2 браковані, успішність 94 відсотки, витрата і прибуток"></div>
@@ -362,7 +368,7 @@
         </thead>
         <tbody>
           <tr><td>Принтери різних марок в одному списку</td>
-              <td class="us yes">Так, 5 екосистем</td><td class="no">Тільки Bambu</td>
+              <td class="us yes">Так, 6 протоколів</td><td class="no">Тільки Bambu</td>
               <td class="no">Тільки Klipper</td><td class="no">Тільки OctoPrint</td></tr>
           <tr><td>Склад філаменту із залишком і ціною</td>
               <td class="us yes">Так</td><td class="no">Ні</td>
@@ -423,23 +429,27 @@
             <h3>Склад</h3>
             <ul>
               <li>Котушки із залишком до грама</li>
-              <li>Автосписання за фактом друку</li>
-              <li>Поріг залишку і прогноз на дні</li>
-              <li>Штрихкоди і NFC</li>
-              <li>Швидка інвентаризація</li>
-              <li>Spoolman: сервер або локально</li>
-              <li>Імпорт і експорт CSV</li>
+              <li>Автосписання за журналом друку</li>
+              <li>Попередження про низький залишок і прогноз на дні</li>
+              <li>Офлайн-каталог: 48 800+ філаментів, 201 бренд, 14 500+ штрихкодів GTIN</li>
+              <li>Читання Bambu Lab RFID (телефони NXP або XIXEI X7) і OpenPrintTag</li>
+              <li>Запис NDEF-міток: web+spoolman, OpenTag3D на NTAG213</li>
+              <li>Сканер штрихкодів і QR, PDF-аркуші з QR-етикетками</li>
+              <li>Інтеграція зі Spoolman</li>
+              <li>Імпорт та експорт CSV</li>
             </ul>
           </div>
           <div class="card">
             <h3>Гроші</h3>
             <ul>
               <li>Собівартість кожного друку</li>
-              <li>Електрика і амортизація</li>
-              <li>Робота і частка браку</li>
-              <li>Калькулятор до друку</li>
-              <li>Мульти-модельний розрахунок</li>
-              <li>Ціна і маржа</li>
+              <li>Розбір .3mf і розрахунок кількох моделей</li>
+              <li>Філамент (продувка окремо), електрика</li>
+              <li>Знос принтера й обладнання, частка браку</li>
+              <li>Пакування, комплектуючі, щомісячні постійні витрати</li>
+              <li>Профілі каналів продажу</li>
+              <li>Націнка, прибуток і ціна беззбитковості</li>
+              <li>Подвійний запис: 20 рахунків, прибутки та збитки, окупність, амортизація, 34 валюти</li>
             </ul>
           </div>
           <div class="card">
@@ -455,13 +465,15 @@
           <div class="card">
             <h3>Принтери</h3>
             <ul>
-              <li>Bambu Lab по локальній мережі</li>
-              <li>Klipper / Moonraker</li>
-              <li>OctoPrint, Prusa, Duet</li>
-              <li>Статус, температури, прогрес</li>
-              <li>Камера</li>
-              <li>Консоль G-code</li>
-              <li>Інтерактивні макроси Klipper</li>
+              <li>Bambu Lab по LAN або через хмару, 14 моделей</li>
+              <li>AMS, AMS Lite, AMS 2 Pro, AMS HT</li>
+              <li>Klipper / Moonraker з Mainsail і Fluidd</li>
+              <li>OctoPrint, PrusaLink, Duet, Repetier</li>
+              <li>Файли по FTPS, таймлапси, пропуск об'єктів</li>
+              <li>1900+ кодів помилок HMS і друку без інтернету</li>
+              <li>Камери: RTSPS, JPEG або власна адреса</li>
+              <li>Віджет Glance, постійне сповіщення, Live Updates в Android 16</li>
+              <li>Консоль G-code та інтерактивні макроси Klipper</li>
             </ul>
           </div>
           <div class="card">
@@ -500,7 +512,8 @@
               <li>Чищення столу, огляд екструдера</li>
               <li>Натяг ременів, змащення осі Z</li>
               <li>Прострочені роботи окремо</li>
-              <li>Профілі K-фактора</li>
+              <li>K-профілі та Pressure Advance за принтером і соплом</li>
+              <li>Паспорт калібрування з 11 параметрів</li>
             </ul>
           </div>
           <div class="card">

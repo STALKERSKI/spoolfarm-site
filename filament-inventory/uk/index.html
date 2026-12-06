@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Облік філаменту — залишки котушок, вага і ціна | SpoolFarm</title>
-<meta name="description" content="Облік котушок філаменту: матеріал, колір, залишок і ціна. Автосписання після завершення друку, QR- та NFC-мітки, попередження про низький залишок, синхронізація зі Spoolman. Застосунок для Android.">
+<title>Склад філаменту з NFC й офлайн-каталогом на 48 800+ позицій | SpoolFarm</title>
+<meta name="description" content="Облік кожної котушки: NFC, штрихкоди й офлайн-каталог із 48 800+ філаментів. Читає мітки Bambu Lab RFID та OpenPrintTag, пише NDEF-мітки, автосписання, попередження про низький залишок, інтеграція зі Spoolman. Android.">
 <link rel="stylesheet" href="/assets/site.css">
 <!--SF:META-->
 <script>document.documentElement.classList.add('js')</script>
@@ -19,8 +19,8 @@
 <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
-<meta property="og:title" content="Облік філаменту — залишки котушок, вага і ціна | SpoolFarm">
-<meta property="og:description" content="Облік котушок філаменту: матеріал, колір, залишок і ціна. Автосписання після завершення друку, QR- та NFC-мітки, попередження про низький залишок, синхронізація зі Spoolman. Застосунок для Android.">
+<meta property="og:title" content="Склад філаменту з NFC й офлайн-каталогом на 48 800+ позицій | SpoolFarm">
+<meta property="og:description" content="Облік кожної котушки: NFC, штрихкоди й офлайн-каталог із 48 800+ філаментів. Читає мітки Bambu Lab RFID та OpenPrintTag, пише NDEF-мітки, автосписання, попередження про низький залишок, інтеграція зі Spoolman. Android.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/filament-inventory/uk/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -29,12 +29,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Облік філаменту — залишки котушок, вага і ціна | SpoolFarm">
-<meta name="twitter:description" content="Облік котушок філаменту: матеріал, колір, залишок і ціна. Автосписання після завершення друку, QR- та NFC-мітки, попередження про низький залишок, синхронізація зі Spoolman. Застосунок для Android.">
+<meta name="twitter:title" content="Склад філаменту з NFC й офлайн-каталогом на 48 800+ позицій | SpoolFarm">
+<meta name="twitter:description" content="Облік кожної котушки: NFC, штрихкоди й офлайн-каталог із 48 800+ філаментів. Читає мітки Bambu Lab RFID та OpenPrintTag, пише NDEF-мітки, автосписання, попередження про низький залишок, інтеграція зі Spoolman. Android.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/filament-inventory/uk/","mainEntity":[{"@type":"Question","name":"Звідки застосунок знає, скільки філаменту пішло?","acceptedAnswer":{"@type":"Answer","text":"Від принтера. Klipper, OctoPrint, Bambu Lab та інші повідомляють про завершену роботу й витрату; грами списуються з котушки, призначеної на цей принтер. Роботу можна внести й руками."}},{"@type":"Question","name":"А якщо я переставляю котушки між принтерами?","acceptedAnswer":{"@type":"Answer","text":"Призначайте котушку на принтер, коли заправляєте. Списання йде за призначенням, тому перестановка посеред тижня не псує цифри за минулий."}},{"@type":"Question","name":"Чи можна перенести свій список?","acceptedAnswer":{"@type":"Answer","text":"Так, через CSV. Обережно з повторним імпортом власного експорту: імпорт завжди ДОДАЄ рядки і не звіряє id, тому один і той самий файл, залитий двічі, подвоїть склад. Майстер імпорту про це попереджає."}},{"@type":"Question","name":"Працює без інтернету?","acceptedAnswer":{"@type":"Answer","text":"Так. Сервера SpoolFarm не існує, акаунтів немає. До принтерів застосунок ходить вашою мережею, Bambu Lab працює в LAN-режимі без хмарного облікового запису."}},{"@type":"Question","name":"Пакування теж рахується?","acceptedAnswer":{"@type":"Answer","text":"Так, пакування — окремий склад із власним порогом дозамовлення, і списується разом із замовленням: коробки закінчуються другими за законом підлості."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/filament-inventory/uk/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"uk","description":"Облік котушок філаменту: матеріал, колір, залишок і ціна. Автосписання після завершення друку, QR- та NFC-мітки, попередження про низький залишок, синхронізація зі Spoolman. Застосунок для Android.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/01-dashboard.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/uk/"},{"@type":"ListItem","position":2,"name":"Облік філаменту","item":"https://spoolfarm.ikkadoes.com/filament-inventory/uk/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/filament-inventory/uk/","mainEntity":[{"@type":"Question","name":"Звідки застосунок знає, скільки філаменту пішло?","acceptedAnswer":{"@type":"Answer","text":"Від принтера. Klipper, OctoPrint, Bambu Lab та інші повідомляють про завершену роботу й витрату; грами списуються з котушки, призначеної на цей принтер. Роботу можна внести й руками."}},{"@type":"Question","name":"А якщо я переставляю котушки між принтерами?","acceptedAnswer":{"@type":"Answer","text":"Призначайте котушку на принтер, коли заправляєте. Списання йде за призначенням, тому перестановка посеред тижня не псує цифри за минулий."}},{"@type":"Question","name":"Чи можна перенести свій список?","acceptedAnswer":{"@type":"Answer","text":"Так, через CSV. Обережно з повторним імпортом власного експорту: імпорт завжди ДОДАЄ рядки і не звіряє id, тому один і той самий файл, залитий двічі, подвоїть склад. Майстер імпорту про це попереджає."}},{"@type":"Question","name":"Працює без інтернету?","acceptedAnswer":{"@type":"Answer","text":"Так. Сервера SpoolFarm не існує, акаунтів немає. До принтерів застосунок ходить вашою мережею, Bambu Lab працює в LAN-режимі без хмарного облікового запису."}},{"@type":"Question","name":"Пакування теж рахується?","acceptedAnswer":{"@type":"Answer","text":"Так, пакування — окремий склад із власним порогом дозамовлення, і списується разом із замовленням: коробки закінчуються другими за законом підлості."}},{"@type":"Question","name":"Чи можна читати мітки моїх котушок Bambu Lab?","acceptedAnswer":{"@type":"Answer","text":"Так, лише читання. Потрібен телефон з NFC-чипом NXP або USB-OTG-рідер XIXEI X7. OpenPrintTag теж читається."}},{"@type":"Question","name":"Чи можна записувати власні мітки?","acceptedAnswer":{"@type":"Answer","text":"Так: NDEF-мітки з посиланнями web+spoolman або OpenTag3D на NTAG213."}},{"@type":"Question","name":"Що охоплює інтеграція зі Spoolman?","acceptedAnswer":{"@type":"Answer","text":"Котушки, філаменти, виробників, користувацькі поля, місця зберігання та мітки."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/filament-inventory/uk/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"uk","description":"Облік кожної котушки: NFC, штрихкоди й офлайн-каталог із 48 800+ філаментів. Читає мітки Bambu Lab RFID та OpenPrintTag, пише NDEF-мітки, автосписання, попередження про низький залишок, інтеграція зі Spoolman. Android.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/v11-01-printers.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/uk/"},{"@type":"ListItem","position":2,"name":"Склад філаменту з NFC й офлайн-каталогом на 48 800+ позицій","item":"https://spoolfarm.ikkadoes.com/filament-inventory/uk/"}]}</script>
 <!--SF:/META-->
 </head>
 <body>
@@ -65,10 +65,8 @@
   <section class="homehero">
     <div>
       <span class="badge"><span class="dot"></span>Android 12+ · у Google Play</span>
-      <h1>Склад філаменту, який не бреше</h1>
-      <p class="lead">Облік котушок для тих, хто друкує на продаж: що лежить на полиці,
-      скільки лишилось на кожній котушці, у скільки вона обійшлася і що від неї лишиться
-      після замовлення.</p>
+      <h1>Склад філаменту, що не бреше</h1>
+      <p class="lead">Облік котушок для тих, хто друкує заради грошей: NFC-мітки, штрихкоди й офлайн-каталог із 48 800+ філаментів — що лежить на полиці, скільки лишилось на кожній котушці, скільки вона коштувала і скільки варта після замовлення.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Встановити з Google Play</a>
         <a class="btn btn-ghost" href="/calculator/uk/">Калькулятор собівартості</a>
@@ -76,8 +74,8 @@
     </div>
     <div class="shot">
       <div class="phone">
-        <img src="/tour/shots/02-spools.jpg" width="1220" height="2712"
-             alt="Список котушок у SpoolFarm: матеріал, колір і залишок по кожній">
+        <img src="/tour/shots/v11-04-stock.jpg" width="672" height="1495"
+             alt="Склад SpoolFarm: 13 котушок, 6919 г у наявності, 2 на вичерпанні, фільтри за матеріалами та прогноз закупівлі">
       </div>
     </div>
   </section>
@@ -100,33 +98,59 @@
     </div>
     <div class="grid">
       <div class="card">
-        <h3>Матеріал і колір</h3>
-        <p>Тип, підтип, виробник, колір справжнім hex, діаметр і вага котушки. Температури
-        сопла та столу, на яких ви її реально друкуєте.</p>
+        <h3>Офлайн-каталог</h3>
+        <p>48 800+ філаментів від 201 бренду, 108 матеріалів і 14 500+ штрихкодів GTIN. Обираєте товар, а не вводите його вручну, і інтернет не потрібен.</p>
       </div>
       <div class="card">
-        <h3>Залишок</h3>
-        <p>Чиста вага, витрачено, лишилось — оновлюється саме після завершення друку і
-        правиться руками, коли ви перезважуєте.</p>
+        <h3>Читання Bambu Lab та OpenPrintTag</h3>
+        <p>Телефони з NFC-чипом NXP або USB-OTG-рідер XIXEI X7 читають мітки Bambu Lab RFID та OpenPrintTag. Читання лише зчитує: залишок ваших котушок ніколи не змінюється.</p>
       </div>
       <div class="card">
-        <h3>Ціна</h3>
-        <p>У скільки обійшлася саме ця котушка, а не сьогоднішній цінник у магазині. Ціна
-        грама йде звідси в кожен розрахунок і в кожне замовлення.</p>
+        <h3>Запис NDEF-міток і сканер</h3>
+        <p>Запис посилань web+spoolman або OpenTag3D на NTAG213. Сканер штрихкодів і QR, друкарські PDF-аркуші з QR-етикетками.</p>
       </div>
       <div class="card">
-        <h3>QR- та NFC-мітки</h3>
-        <p>Наклеїли мітку, піднесли телефон — відкрилася потрібна картка. Без гортання
-        сорока сірих.</p>
+        <h3>Матеріал, колір, ціна</h3>
+        <p>Виробник, матеріал і варіант, колір зі справжнім hex і те, скільки коштувала котушка — ціна грама потрапляє в кожен розрахунок і кожне замовлення.</p>
       </div>
       <div class="card">
-        <h3>Попередження про низький залишок</h3>
-        <p>Поріг по котушці та по матеріалу. Попередження приходить до того, як філамент
-        скінчиться посеред друку, а не після.</p>
+        <h3>Списання йде за друком</h3>
+        <p>Грами знімаються з котушки автоматично за журналом друку, а пакування списується разом із замовленням. Попередження про низький залишок приходить до того, як закінчиться філамент або коробки.</p>
       </div>
       <div class="card">
-        <h3>Синхронізація зі Spoolman</h3>
-        <p>Склад уже ведеться у Spoolman? Синхронізуйте, а не вбивайте все двічі.</p>
+        <h3>Інтеграція зі Spoolman</h3>
+        <p>Уже ведете склад у Spoolman? Охоплено котушки, філаменти, виробників, користувацькі поля, місця зберігання та мітки.</p>
+      </div>
+      <div class="card">
+        <h3>K-профілі за котушкою і принтером</h3>
+        <p>K (Bambu) і Pressure Advance (Klipper) зберігаються за принтером і соплом, імпорт із принтера Bambu або з набору OrcaSlicer, а паспорт калібрування з 11 параметрів — за принтером, соплом і котушкою.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="homehero">
+    <div>
+      <h2>Піднесли телефон до котушки Bambu Lab — уся картка готова</h2>
+      <p>Піднесіть телефон до RFID-мітки: одразу видно матеріал, колір, вагу нетто, температури сопла й столу, режим сушіння та серійний номер котушки. Додайте котушку на склад або прив'яжіть мітку до наявної.</p>
+      <p>Сканування лише читає. Воно ніколи не змінює залишок ваших котушок.</p>
+    </div>
+    <div class="shot">
+      <div class="phone">
+        <img src="/tour/shots/v11-02-nfc-tag.jpg" width="672" height="1495" loading="lazy"
+             alt="Результат читання RFID-мітки Bambu Lab: PLA Matte Mandarin Orange, 1000 г, температури, сушіння 55 °C 8 год, кнопки додавання на склад і прив'язки до котушки">
+      </div>
+    </div>
+  </section>
+
+  <section class="homehero">
+    <div>
+      <h2>Нова котушка за кілька дотиків</h2>
+      <p>Виробники з каталогу, матеріал і варіант, назва кольору з hex. Нічого не треба вводити з нуля, якщо товар уже є в списку з 48 800+ позицій.</p>
+    </div>
+    <div class="shot">
+      <div class="phone">
+        <img src="/tour/shots/v11-03-new-spool.jpg" width="672" height="1495" loading="lazy"
+             alt="Форма нової котушки: чипи виробників із вибраним Bambu Lab, PLA Matte, назва кольору Mandarin Orange і його hex-код">
       </div>
     </div>
   </section>
@@ -157,6 +181,15 @@
     <h3 class="q">Пакування теж рахується?</h3>
     <p>Так, пакування — окремий склад із власним порогом дозамовлення, і списується разом
     із замовленням: коробки закінчуються другими за законом підлості.</p>
+
+    <h3 class="q">Чи можна читати мітки моїх котушок Bambu Lab?</h3>
+    <p>Так, лише читання. Потрібен телефон з NFC-чипом NXP або USB-OTG-рідер XIXEI X7. OpenPrintTag теж читається.</p>
+
+    <h3 class="q">Чи можна записувати власні мітки?</h3>
+    <p>Так: NDEF-мітки з посиланнями web+spoolman або OpenTag3D на NTAG213.</p>
+
+    <h3 class="q">Що охоплює інтеграція зі Spoolman?</h3>
+    <p>Котушки, філаменти, виробників, користувацькі поля, місця зберігання та мітки.</p>
   </section>
 
   <section class="section">

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpoolFarm — калькулятор собівартості 3D-друку і менеджер ферми</title>
-<meta name="description" content="Калькулятор собівартості 3D-друку, склад філаменту, замовлення та керування принтерами Klipper, Bambu Lab і OctoPrint — в одному застосунку для Android. Без серверів, без аналітики, без облікових записів.">
+<title>SpoolFarm — монітор ферми 3D-принтерів, склад філаменту з NFC і калькулятор собівартості друку</title>
+<meta name="description" content="Один застосунок для Android: моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі та калібрування, чесна собівартість друку, замовлення і подвійний запис. Без серверів SpoolFarm, облікових записів і реклами.">
 <link rel="stylesheet" href="/assets/site.css">
 <!--SF:META-->
 <script>document.documentElement.classList.add('js')</script>
@@ -19,8 +19,8 @@
 <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
-<meta property="og:title" content="SpoolFarm — калькулятор собівартості 3D-друку і менеджер ферми">
-<meta property="og:description" content="Калькулятор собівартості 3D-друку, склад філаменту, замовлення та керування принтерами Klipper, Bambu Lab і OctoPrint — в одному застосунку для Android. Без серверів, без аналітики, без облікових записів.">
+<meta property="og:title" content="SpoolFarm — монітор ферми 3D-принтерів, склад філаменту з NFC і калькулятор собівартості друку">
+<meta property="og:description" content="Один застосунок для Android: моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі та калібрування, чесна собівартість друку, замовлення і подвійний запис. Без серверів SpoolFarm, облікових записів і реклами.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/uk/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -29,10 +29,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SpoolFarm — калькулятор собівартості 3D-друку і менеджер ферми">
-<meta name="twitter:description" content="Калькулятор собівартості 3D-друку, склад філаменту, замовлення та керування принтерами Klipper, Bambu Lab і OctoPrint — в одному застосунку для Android. Без серверів, без аналітики, без облікових записів.">
+<meta name="twitter:title" content="SpoolFarm — монітор ферми 3D-принтерів, склад філаменту з NFC і калькулятор собівартості друку">
+<meta name="twitter:description" content="Один застосунок для Android: моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі та калібрування, чесна собівартість друку, замовлення і подвійний запис. Без серверів SpoolFarm, облікових записів і реклами.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/uk/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"uk","description":"Калькулятор собівартості 3D-друку, склад філаменту, замовлення та керування принтерами Klipper, Bambu Lab і OctoPrint — в одному застосунку для Android. Без серверів, без аналітики, без облікових записів.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/01-dashboard.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/uk/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"uk","description":"Один застосунок для Android: моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі та калібрування, чесна собівартість друку, замовлення і подвійний запис. Без серверів SpoolFarm, облікових записів і реклами.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/v11-01-printers.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
 <!--SF:/META-->
 </head>
 <body>
@@ -63,9 +63,8 @@
   <section class="homehero">
     <div>
       <span class="badge"><span class="dot"></span>Android 12+ · у Google Play</span>
-      <h1>Ферма, у якої сходиться каса</h1>
-      <p class="lead">Калькулятор собівартості 3D-друку, склад філаменту, замовлення та живе
-      керування принтерами — на телефоні, який і так у вас в кишені.</p>
+      <h1>Один локальний центр для всієї ферми</h1>
+      <p class="lead">Моніторинг принтерів різних марок, склад філаменту з NFC, K-профілі та калібрування, чесна собівартість друку і бухгалтерія бізнесу — на телефоні, який і так у вашій кишені.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Встановити з Google Play</a>
         <a class="btn btn-ghost" href="/tour/uk/">Переглянути огляд</a>
@@ -73,8 +72,8 @@
     </div>
     <div class="shot">
       <div class="phone">
-        <img src="/tour/shots/01-dashboard.jpg" width="1220" height="2712"
-             alt="Дашборд SpoolFarm: плитки чотирьох принтерів зі статусами, прогресом і температурами">
+        <img src="/tour/shots/v11-01-printers.jpg" width="672" height="1495"
+             alt="Список принтерів SpoolFarm: Bambu Lab X1C, Bambu Lab A1 і Voron 2.4 у друці, з прогресом, температурами та кнопками паузи й зупинки">
       </div>
     </div>
   </section>
@@ -85,32 +84,31 @@
     </div>
     <div class="grid">
       <div class="card">
-        <h3>Склад, який сходиться</h3>
-        <p>Каталог котушок з матеріалом, кольором і залишком. Сканування штрихкодів,
-        автосписання за фактом завершеного друку, попередження про низький запас — до того
-        як філамент закінчиться посеред роботи.</p>
+        <h3>Усі принтери в одному списку</h3>
+        <p>Bambu Lab по локальній мережі (без хмарного облікового запису) або через Bambu Cloud, Klipper/Moonraker із вбудованими Mainsail і Fluidd, OctoPrint, PrusaLink, Duet і Repetier. Камери, віджет на домашньому екрані, постійне сповіщення з часом завершення та шаром, Live Updates в Android 16.</p>
       </div>
       <div class="card">
-        <h3>Замовлення і справжня собівартість</h3>
-        <p>Філамент, електрика, амортизація, робота і пакування в одному розрахунку.
-        Цільова ціна і маржа. Рахунки в PDF з вашими реквізитами.
-        <a href="/calculator/uk/">Як рахується собівартість друку</a>.</p>
+        <h3>Склад філаменту з NFC</h3>
+        <p>Офлайн-каталог із 48 800+ філаментів, 201 бренду і 14 500+ штрихкодів GTIN. Читання міток Bambu Lab RFID та OpenPrintTag, запис NDEF-міток, сканер штрихкодів і QR. Автосписання за журналом друку та попередження про низький залишок.</p>
       </div>
       <div class="card">
-        <h3>Принтери в одному місці</h3>
-        <p>Klipper/Moonraker, Duet і Bambu Lab — останній по локальній мережі, без хмарного
-        облікового запису. Живий статус, консоль G-code, інтерактивні макроси калібрування.</p>
+        <h3>K-профілі та калібрування</h3>
+        <p>K (Bambu) і Pressure Advance (Klipper) — для кожного принтера та сопла 0,1–3,0 мм. Імпорт із принтера Bambu або з набору OrcaSlicer, дочірні профілі з контролем дрейфу та паспорт калібрування з 11 параметрів.</p>
+      </div>
+      <div class="card">
+        <h3>Чесна собівартість і замовлення</h3>
+        <p>Філамент, електрика, знос принтера й обладнання, брак, пакування та щомісячні постійні витрати в одному розрахунку, з ціною за каналами продажу. Замовлення з кількох позицій і рахунки в PDF із вашими реквізитами. <a href="/calculator/uk/">Як рахується собівартість друку</a>.</p>
+      </div>
+      <div class="card">
+        <h3>Бухгалтерія бізнесу</h3>
+        <p>Подвійний запис за 20 рахунками, звіт про прибутки та збитки, окупність, амортизація активів і 34 валюти. Аналітика за принтерами, матеріалами та клієнтами.</p>
       </div>
       <div class="card">
         <h3>Вбудовується у вашу роботу</h3>
-        <p>Сповіщення в Telegram, Discord і через вебхуки. Синхронізація зі Spoolman.
-        Серверний режим з веб-інтерфейсом у вашій мережі. CSV і зашифровані резервні копії.
-        Сім мов.</p>
+        <p>Telegram-бот, Discord, ntfy і вебхуки. Виявлення «спагеті» через ваш власний сервер Obico ML. Вбудований веб-інтерфейс на 20+ сторінок для ПК у вашій мережі або через VPN. Автокопії AES-256-GCM, імпорт і експорт CSV, сім мов.</p>
       </div>
     </div>
-    <p class="sub" style="margin-top:28px">Застосунок екран за екраном — в
-    <a href="/tour/uk/">огляді</a>, детальні відповіді — в розділі
-    <a href="/faq/uk/">питань і відповідей</a>.</p>
+    <p class="sub" style="margin-top:28px">Застосунок екран за екраном — в <a href="/tour/uk/">огляді</a>, докладні відповіді — в розділі <a href="/faq/uk/">питань і відповідей</a>. 14 днів безкоштовно для прийнятних нових підписників; підписка на місяць або рік чи разова покупка Lifetime.</p>
   </section>
 
   <section class="section">

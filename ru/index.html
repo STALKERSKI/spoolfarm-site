@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpoolFarm — калькулятор себестоимости 3D-печати и менеджер фермы</title>
-<meta name="description" content="Калькулятор себестоимости 3D-печати, склад филамента, заказы и управление принтерами Klipper, Bambu Lab и OctoPrint — в одном приложении для Android. Ни серверов, ни аналитики, ни учётных записей.">
+<title>SpoolFarm — монитор фермы 3D-принтеров, склад филамента с NFC и калькулятор себестоимости печати</title>
+<meta name="description" content="Одно приложение для Android: мониторинг принтеров разных марок, склад филамента с NFC, K-профили и калибровки, честная себестоимость печати, заказы и двойная запись. Без серверов SpoolFarm, учётных записей и рекламы.">
 <link rel="stylesheet" href="/assets/site.css">
 <!--SF:META-->
 <script>document.documentElement.classList.add('js')</script>
@@ -19,8 +19,8 @@
 <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
-<meta property="og:title" content="SpoolFarm — калькулятор себестоимости 3D-печати и менеджер фермы">
-<meta property="og:description" content="Калькулятор себестоимости 3D-печати, склад филамента, заказы и управление принтерами Klipper, Bambu Lab и OctoPrint — в одном приложении для Android. Ни серверов, ни аналитики, ни учётных записей.">
+<meta property="og:title" content="SpoolFarm — монитор фермы 3D-принтеров, склад филамента с NFC и калькулятор себестоимости печати">
+<meta property="og:description" content="Одно приложение для Android: мониторинг принтеров разных марок, склад филамента с NFC, K-профили и калибровки, честная себестоимость печати, заказы и двойная запись. Без серверов SpoolFarm, учётных записей и рекламы.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/ru/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -29,10 +29,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SpoolFarm — калькулятор себестоимости 3D-печати и менеджер фермы">
-<meta name="twitter:description" content="Калькулятор себестоимости 3D-печати, склад филамента, заказы и управление принтерами Klipper, Bambu Lab и OctoPrint — в одном приложении для Android. Ни серверов, ни аналитики, ни учётных записей.">
+<meta name="twitter:title" content="SpoolFarm — монитор фермы 3D-принтеров, склад филамента с NFC и калькулятор себестоимости печати">
+<meta name="twitter:description" content="Одно приложение для Android: мониторинг принтеров разных марок, склад филамента с NFC, K-профили и калибровки, честная себестоимость печати, заказы и двойная запись. Без серверов SpoolFarm, учётных записей и рекламы.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/ru/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"ru","description":"Калькулятор себестоимости 3D-печати, склад филамента, заказы и управление принтерами Klipper, Bambu Lab и OctoPrint — в одном приложении для Android. Ни серверов, ни аналитики, ни учётных записей.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/01-dashboard.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/ru/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"ru","description":"Одно приложение для Android: мониторинг принтеров разных марок, склад филамента с NFC, K-профили и калибровки, честная себестоимость печати, заказы и двойная запись. Без серверов SpoolFarm, учётных записей и рекламы.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/v11-01-printers.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
 <!--SF:/META-->
 </head>
 <body>
@@ -64,9 +64,8 @@
   <section class="homehero">
     <div>
       <span class="badge"><span class="dot"></span>Android 12+ · в Google Play</span>
-      <h1>Ферма, у которой сходится касса</h1>
-      <p class="lead">Калькулятор себестоимости 3D-печати, склад филамента, заказы и живое
-      управление принтерами — на телефоне, который и так у вас в кармане.</p>
+      <h1>Один локальный центр для всей фермы</h1>
+      <p class="lead">Мониторинг принтеров разных марок, склад филамента с NFC, K-профили и калибровки, честная себестоимость печати и бухгалтерия бизнеса — на телефоне, который и так у вас в кармане.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Установить из Google Play</a>
         <a class="btn btn-ghost" href="/tour/ru/">Посмотреть обзор</a>
@@ -74,8 +73,8 @@
     </div>
     <div class="shot">
       <div class="phone">
-        <img src="/tour/shots/01-dashboard.jpg" width="1220" height="2712"
-             alt="Дашборд SpoolFarm: плитки четырёх принтеров со статусами, прогрессом и температурами">
+        <img src="/tour/shots/v11-01-printers-ru.jpg" width="672" height="1495"
+             alt="Список принтеров SpoolFarm: Bambu Lab X1C, Bambu Lab A1 и Voron 2.4 в печати, с прогрессом, температурами и кнопками паузы и остановки">
       </div>
     </div>
   </section>
@@ -86,32 +85,31 @@
     </div>
     <div class="grid">
       <div class="card">
-        <h3>Склад, который сходится</h3>
-        <p>Каталог катушек с материалом, цветом и остатком. Сканирование штрихкодов,
-        автосписание по факту завершённой печати, предупреждение о низком запасе — до того
-        как филамент кончится посреди работы.</p>
+        <h3>Все принтеры в одном списке</h3>
+        <p>Bambu Lab по локальной сети (без облачного аккаунта) или через Bambu Cloud, Klipper/Moonraker со встроенными Mainsail и Fluidd, OctoPrint, PrusaLink, Duet и Repetier. Камеры, виджет на домашнем экране, постоянное уведомление со временем окончания и слоем, Live Updates в Android 16.</p>
       </div>
       <div class="card">
-        <h3>Заказы и настоящая себестоимость</h3>
-        <p>Филамент, электричество, амортизация, работа и упаковка в одном расчёте.
-        Целевая цена и маржа. Счета в PDF с вашими реквизитами.
-        <a href="/calculator/ru/">Как считается себестоимость печати</a>.</p>
+        <h3>Склад филамента с NFC</h3>
+        <p>Офлайн-каталог из 48 800+ филаментов, 201 бренда и 14 500+ штрихкодов GTIN. Чтение меток Bambu Lab RFID и OpenPrintTag, запись NDEF-меток, сканер штрихкодов и QR. Автосписание по журналу печати и предупреждения о низком остатке.</p>
       </div>
       <div class="card">
-        <h3>Принтеры в одном месте</h3>
-        <p>Klipper/Moonraker, Duet и Bambu Lab — последний по локальной сети, без облачной
-        учётной записи. Живой статус, консоль G-code, интерактивные макросы калибровки.</p>
+        <h3>K-профили и калибровки</h3>
+        <p>K (Bambu) и Pressure Advance (Klipper) — для каждого принтера и сопла 0,1–3,0 мм. Импорт с принтера Bambu или из набора OrcaSlicer, дочерние профили с контролем дрейфа и паспорт калибровки из 11 параметров.</p>
+      </div>
+      <div class="card">
+        <h3>Честная себестоимость и заказы</h3>
+        <p>Филамент, электричество, износ принтера и оборудования, брак, упаковка и ежемесячные постоянные расходы в одном расчёте, с ценой по каналам продаж. Заказы из нескольких позиций и счета в PDF с вашими реквизитами. <a href="/calculator/ru/">Как считается себестоимость печати</a>.</p>
+      </div>
+      <div class="card">
+        <h3>Бухгалтерия бизнеса</h3>
+        <p>Двойная запись по 20 счетам, отчёт о прибылях и убытках, окупаемость, амортизация активов и 34 валюты. Аналитика по принтерам, материалам и клиентам.</p>
       </div>
       <div class="card">
         <h3>Встраивается в вашу работу</h3>
-        <p>Уведомления в Telegram, Discord и через вебхуки. Синхронизация со Spoolman.
-        Режим сервера с веб-интерфейсом в вашей сети. CSV и зашифрованные резервные копии.
-        Семь языков.</p>
+        <p>Telegram-бот, Discord, ntfy и вебхуки. Поиск «спагетти» через ваш собственный сервер Obico ML. Встроенный веб-интерфейс на 20+ страниц для ПК в вашей сети или по VPN. Автокопии AES-256-GCM, импорт и экспорт CSV, семь языков.</p>
       </div>
     </div>
-    <p class="sub" style="margin-top:28px">Приложение экран за экраном — в
-    <a href="/tour/ru/">обзоре</a>, подробные ответы — в разделе
-    <a href="/faq/ru/">вопросов и ответов</a>.</p>
+    <p class="sub" style="margin-top:28px">Приложение экран за экраном — в <a href="/tour/ru/">обзоре</a>, подробные ответы — в разделе <a href="/faq/ru/">вопросов и ответов</a>. 14 дней бесплатно для подходящих новых подписчиков; подписка на месяц или год либо разовая покупка Lifetime.</p>
   </section>
 
   <section class="section">

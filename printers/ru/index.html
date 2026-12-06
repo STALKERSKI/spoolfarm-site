@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Одно приложение для Klipper, Bambu Lab и OctoPrint | SpoolFarm</title>
-<meta name="description" content="Контроль всех 3D-принтеров с телефона: Klipper/Moonraker, Bambu Lab по локальной сети, OctoPrint, Prusa Connect, Duet и Repetier. Живой статус, камера, консоль G-code, макросы калибровки.">
+<title>Монитор 3D-принтеров разных марок: Bambu Lab, Klipper, OctoPrint | SpoolFarm</title>
+<meta name="description" content="Контроль всех 3D-принтеров с телефона: Bambu Lab по локальной сети или через облако, Klipper/Moonraker с Mainsail и Fluidd, OctoPrint, PrusaLink, Duet и Repetier. Камеры, виджет, Telegram и 1900+ кодов ошибок без интернета.">
 <link rel="stylesheet" href="/assets/site.css">
 <!--SF:META-->
 <script>document.documentElement.classList.add('js')</script>
@@ -19,8 +19,8 @@
 <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpoolFarm">
-<meta property="og:title" content="Одно приложение для Klipper, Bambu Lab и OctoPrint | SpoolFarm">
-<meta property="og:description" content="Контроль всех 3D-принтеров с телефона: Klipper/Moonraker, Bambu Lab по локальной сети, OctoPrint, Prusa Connect, Duet и Repetier. Живой статус, камера, консоль G-code, макросы калибровки.">
+<meta property="og:title" content="Монитор 3D-принтеров разных марок: Bambu Lab, Klipper, OctoPrint | SpoolFarm">
+<meta property="og:description" content="Контроль всех 3D-принтеров с телефона: Bambu Lab по локальной сети или через облако, Klipper/Moonraker с Mainsail и Fluidd, OctoPrint, PrusaLink, Duet и Repetier. Камеры, виджет, Telegram и 1900+ кодов ошибок без интернета.">
 <meta property="og:url" content="https://spoolfarm.ikkadoes.com/printers/ru/">
 <meta property="og:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -29,12 +29,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Одно приложение для Klipper, Bambu Lab и OctoPrint | SpoolFarm">
-<meta name="twitter:description" content="Контроль всех 3D-принтеров с телефона: Klipper/Moonraker, Bambu Lab по локальной сети, OctoPrint, Prusa Connect, Duet и Repetier. Живой статус, камера, консоль G-code, макросы калибровки.">
+<meta name="twitter:title" content="Монитор 3D-принтеров разных марок: Bambu Lab, Klipper, OctoPrint | SpoolFarm">
+<meta name="twitter:description" content="Контроль всех 3D-принтеров с телефона: Bambu Lab по локальной сети или через облако, Klipper/Moonraker с Mainsail и Fluidd, OctoPrint, PrusaLink, Duet и Repetier. Камеры, виджет, Telegram и 1900+ кодов ошибок без интернета.">
 <meta name="twitter:image" content="https://spoolfarm.ikkadoes.com/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/printers/ru/","mainEntity":[{"@type":"Question","name":"Нужен ли облачный аккаунт для Bambu Lab?","acceptedAnswer":{"@type":"Answer","text":"Нет. LAN-режим работает по коду доступа с экрана принтера. Если принтер отвечает ошибкой авторизации, дело почти всегда в коде доступа, а не в сети."}},{"@type":"Question","name":"А из-за пределов домашней сети?","acceptedAnswer":{"@type":"Answer","text":"Да, через свой VPN или Tailscale — приложение ходит по тому адресу, который вы указали. Сервера SpoolFarm посередине нет, поэтому мы и не видим ваши принтеры."}},{"@type":"Question","name":"Не съест ли это мобильный трафик?","acceptedAnswer":{"@type":"Answer","text":"Принтеры Bambu сами шлют около 13 КБ примерно раз в секунду, и частота не регулируется — на лимитном тарифе это заметно. Ровно для этого есть экономия мобильного трафика."}},{"@type":"Question","name":"Слежение сажает батарею?","acceptedAnswer":{"@type":"Answer","text":"Сажало, и это исправлено: фоновое потребление упало примерно с 21 % до 4–6 % доли приложения. Виновато было не само слежение, а расшифровка настроек при каждом обновлении данных."}},{"@type":"Question","name":"Умеет ли оно ловить брак печати?","acceptedAnswer":{"@type":"Answer","text":"Да, через ваш собственный сервер Obico ML. Кадры уходят по тому адресу, который вы настроили, и никуда больше."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/printers/ru/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"ru","description":"Контроль всех 3D-принтеров с телефона: Klipper/Moonraker, Bambu Lab по локальной сети, OctoPrint, Prusa Connect, Duet и Repetier. Живой статус, камера, консоль G-code, макросы калибровки.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/01-dashboard.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/ru/"},{"@type":"ListItem","position":2,"name":"Одно приложение для Klipper, Bambu Lab и OctoPrint","item":"https://spoolfarm.ikkadoes.com/printers/ru/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://spoolfarm.ikkadoes.com/printers/ru/","mainEntity":[{"@type":"Question","name":"Нужен ли облачный аккаунт для Bambu Lab?","acceptedAnswer":{"@type":"Answer","text":"Нет. LAN-режим работает по коду доступа с экрана принтера. Если принтер отвечает ошибкой авторизации, дело почти всегда в коде доступа, а не в сети."}},{"@type":"Question","name":"А из-за пределов домашней сети?","acceptedAnswer":{"@type":"Answer","text":"Да, через свой VPN или Tailscale — приложение ходит по тому адресу, который вы указали. Сервера SpoolFarm посередине нет, поэтому мы и не видим ваши принтеры."}},{"@type":"Question","name":"Не съест ли это мобильный трафик?","acceptedAnswer":{"@type":"Answer","text":"Принтеры Bambu сами шлют около 13 КБ примерно раз в секунду, и частота не регулируется — на лимитном тарифе это заметно. Ровно для этого есть экономия мобильного трафика."}},{"@type":"Question","name":"Слежение сажает батарею?","acceptedAnswer":{"@type":"Answer","text":"Сажало, и это исправлено: фоновое потребление упало примерно с 21 % до 4–6 % доли приложения. Виновато было не само слежение, а расшифровка настроек при каждом обновлении данных."}},{"@type":"Question","name":"Умеет ли оно ловить брак печати?","acceptedAnswer":{"@type":"Answer","text":"Да, через ваш собственный сервер Obico ML. Кадры уходят по тому адресу, который вы настроили, и никуда больше."}},{"@type":"Question","name":"Работает ли камера в облачном режиме Bambu?","acceptedAnswer":{"@type":"Answer","text":"Нет. Когда принтер Bambu Lab подключён через облако, камеры нет. Для камеры используйте LAN-режим."}},{"@type":"Question","name":"Проверка пустого стола — это ИИ?","acceptedAnswer":{"@type":"Answer","text":"Нет. Проверка перед печатью из очереди — это локальное сравнение изображений с камеры на вашем телефоне. ИИ — это поиск «спагетти», и он работает на вашем собственном сервере Obico ML."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpoolFarm","url":"https://spoolfarm.ikkadoes.com/printers/ru/","applicationCategory":"BusinessApplication","operatingSystem":"Android 12+","inLanguage":"ru","description":"Контроль всех 3D-принтеров с телефона: Bambu Lab по локальной сети или через облако, Klipper/Moonraker с Mainsail и Fluidd, OctoPrint, PrusaLink, Duet и Repetier. Камеры, виджет, Telegram и 1900+ кодов ошибок без интернета.","image":"https://spoolfarm.ikkadoes.com/assets/og.png","screenshot":"https://spoolfarm.ikkadoes.com/tour/shots/v11-01-printers.jpg","downloadUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","installUrl":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm","availability":"https://schema.org/InStock"},"author":{"@type":"Organization","name":"IkkaDoes","email":"spoolfarm@ikkadoes.com"},"publisher":{"@type":"Organization","name":"IkkaDoes"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpoolFarm","item":"https://spoolfarm.ikkadoes.com/ru/"},{"@type":"ListItem","position":2,"name":"Монитор 3D-принтеров разных марок: Bambu Lab, Klipper, OctoPrint","item":"https://spoolfarm.ikkadoes.com/printers/ru/"}]}</script>
 <!--SF:/META-->
 </head>
 <body>
@@ -66,9 +66,7 @@
     <div>
       <span class="badge"><span class="dot"></span>Android 12+ · в Google Play</span>
       <h1>Все принтеры в одном списке</h1>
-      <p class="lead">Четыре машины трёх производителей не должны означать четыре
-      приложения. Klipper, Bambu Lab, OctoPrint, Prusa, Duet и Repetier отчитываются на
-      один экран — статус, температуры, прогресс и камера.</p>
+      <p class="lead">Четыре машины трёх производителей не должны означать четыре приложения. Bambu Lab, Klipper, OctoPrint, PrusaLink, Duet и Repetier отчитываются на один экран — статус, температуры, прогресс и камеры. Bambu Lab по локальной сети не требует облачного аккаунта.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ikkadoes.spoolfarm">Установить из Google Play</a>
         <a class="btn btn-ghost" href="/tour/ru/">Обзор приложения</a>
@@ -76,8 +74,8 @@
     </div>
     <div class="shot">
       <div class="phone">
-        <img src="/tour/shots/01-dashboard.jpg" width="1220" height="2712"
-             alt="Дашборд SpoolFarm: принтеры разных производителей в одном списке">
+        <img src="/tour/shots/v11-01-printers-ru.jpg" width="672" height="1495"
+             alt="Список принтеров SpoolFarm: Bambu Lab X1C, Bambu Lab A1 и Voron 2.4 в одном списке с прогрессом и температурами">
       </div>
     </div>
   </section>
@@ -88,24 +86,28 @@
     </div>
     <div class="grid">
       <div class="card">
+        <h3>Bambu Lab: LAN или облако</h3>
+        <p>14 моделей — от X1 и P1 до A1 и H2. Для LAN-режима нужен только код доступа принтера, без облачного аккаунта. Вход в Bambu Cloud возможен, если он удобнее; в облачном режиме камеры нет.</p>
+      </div>
+      <div class="card">
+        <h3>AMS, AMS Lite, AMS 2 Pro, AMS HT</h3>
+        <p>Влажность, температура, загрузка и выгрузка, сушка — по каждому блоку. Катушки читаются с RFID-меток.</p>
+      </div>
+      <div class="card">
+        <h3>Файлы, таймлапсы, коды ошибок</h3>
+        <p>Файловый менеджер по FTPS, таймлапсы, пропуск объектов и 1900+ кодов ошибок HMS и печати с переводом без интернета — таблица лежит внутри приложения.</p>
+      </div>
+      <div class="card">
         <h3>Klipper и Moonraker</h3>
-        <p>Полный статус, консоль G-code и интерактивные макросы калибровки, включая винты
-        стола — с настоящими именами винтов из вашего конфига.</p>
+        <p>Встроенные Mainsail и Fluidd, параметрические макросы, BED_MESH, SCREWS_TILT, QGL и Z_TILT, резервные копии конфигов и очередь заданий. Винты стола — с настоящими именами из вашего конфига.</p>
       </div>
       <div class="card">
-        <h3>Bambu Lab по локальной сети</h3>
-        <p>X1, P1, A1 и H2 в LAN-режиме, без облачного аккаунта. Принтер сам сообщает свою
-        модель, так что приложение не гадает. Вход в облако возможен, если он вам удобнее.</p>
+        <h3>OctoPrint, PrusaLink, Duet, Repetier</h3>
+        <p>Остальная полка — в том же списке и в том же учёте, без второго приложения и без второй таблицы.</p>
       </div>
       <div class="card">
-        <h3>OctoPrint</h3>
-        <p>Статус работы, температуры и управление по API-ключу, с тем же списанием
-        филамента по завершении печати.</p>
-      </div>
-      <div class="card">
-        <h3>Prusa Connect, Duet, Repetier</h3>
-        <p>Остальная полка — в том же списке и в том же учёте, без второго приложения и без
-        второй таблицы.</p>
+        <h3>Камеры, виджет, живое уведомление</h3>
+        <p>Камеры по RTSPS, JPEG или вашему адресу, полноэкранный просмотр. Виджет Glance на домашнем экране и постоянное уведомление со временем окончания и слоем, а также Live Updates в Android 16.</p>
       </div>
     </div>
   </section>
@@ -115,17 +117,17 @@
       <h2>Что можно сделать с телефона</h2>
     </div>
     <div class="callout">
-      <p><strong>Смотреть.</strong> Статус, температуры сопла и стола, прогресс, остаток
-      времени и камера по каждой машине.</p>
-      <p><strong>Вмешаться.</strong> Пауза, продолжение, отмена, отправка G-code из консоли
+      <p><strong>Смотреть.</strong> Статус, температуры сопла и стола, прогресс, остаток времени, камеры, виджет на
+      домашнем экране и уведомление со временем окончания и слоем.</p>
+      <p><strong>Вмешаться.</strong> Пауза, продолжение, отмена, пропуск объектов, отправка G-code из консоли
       с историей — валидатор предупреждает, но не блокирует: макросы Klipper это законные
       команды, которые строгий разборщик отверг бы.</p>
-      <p><strong>Откалибровать.</strong> Интерактивные макросы проводят по винтам стола и
-      другим процедурам, вместо того чтобы заставлять вас перенабирать координаты.</p>
-      <p><strong>Узнать.</strong> Telegram, Discord или свой вебхук, когда работа
-      закончилась или принтер встал с ошибкой — коды ошибок Bambu Lab переведены на
+      <p><strong>Откалибровать.</strong> Интерактивные макросы проводят по винтам стола и другим процедурам. Значения K и
+      Pressure Advance хранятся по принтеру и соплу, с паспортом калибровки.</p>
+      <p><strong>Узнать.</strong> Telegram-бот с меню принтеров, очереди, катушек и AMS и фото с камер, Discord, ntfy или
+      свой вебхук, когда работа закончилась или принтер встал с ошибкой — коды ошибок Bambu Lab переведены на
       человеческий язык.</p>
-      <p style="margin:0"><strong>Поднять.</strong> Умная розетка перезапустит принтер,
+      <p style="margin:0"><strong>Поднять.</strong> Умная розетка (Tasmota или вебхук) перезапустит принтер,
       который перестал отвечать, без похода в мастерскую.</p>
     </div>
   </section>
@@ -156,6 +158,12 @@
     <h3 class="q">Умеет ли оно ловить брак печати?</h3>
     <p>Да, через ваш собственный сервер Obico ML. Кадры уходят по тому адресу, который вы
     настроили, и никуда больше.</p>
+
+    <h3 class="q">Работает ли камера в облачном режиме Bambu?</h3>
+    <p>Нет. Когда принтер Bambu Lab подключён через облако, камеры нет. Для камеры используйте LAN-режим.</p>
+
+    <h3 class="q">Проверка пустого стола — это ИИ?</h3>
+    <p>Нет. Проверка перед печатью из очереди — это локальное сравнение изображений с камеры на вашем телефоне. ИИ — это поиск «спагетти», и он работает на вашем собственном сервере Obico ML.</p>
   </section>
 
   <section class="section">
